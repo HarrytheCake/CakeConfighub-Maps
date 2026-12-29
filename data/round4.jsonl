@@ -19,7 +19,7 @@
 {"name":"AppleSkin","mr":19,"cf":5,"modid":"appleskin","license":"Unlicense","source":"https://github.com/squeek502/AppleSkin","status":"mapped","targets":["1.21.1/fabric","26.1.2/fabric"],"note":"1.20.4 NeoForge TOML conflicts with bundled common JSON5 map"}
 {"name":"Not Enough Animations","mr":20,"cf":83,"modid":"notenoughanimations","license":"LicenseRef-tr7zw-Protective-License","source":"https://github.com/tr7zw/NotEnoughAnimations","status":"mapped","targets":["1.21.1/common","1.20.1/common","26.1.2/common","1.20.4/common"],"note":""}
 {"name":"Reese's Sodium Options","mr":21,"cf":null,"modid":"reeses-sodium-options","license":"MIT","source":"https://github.com/FlashyReese/reeses-sodium-options","status":"blocked","targets":[],"note":"Required Sodium crashes on 26.1.2 NeoForge"}
-{"name":"Just Enough Items (JEI)","mr":22,"cf":1,"modid":"","license":"MIT","source":"https://github.com/mezz/JustEnoughItems","status":"todo","targets":[],"note":""}
+{"name":"Just Enough Items (JEI)","mr":22,"cf":1,"modid":"jei","license":"MIT","source":"https://github.com/mezz/JustEnoughItems","status":"covered","targets":["1.20.1","1.21.1","26.1.2"],"note":""}
 {"name":"3D Skin Layers","mr":23,"cf":152,"modid":"skinlayers3d","license":"LicenseRef-tr7zw-Protective-License","source":"https://github.com/tr7zw/3d-skin-layers","status":"mapped","targets":["1.21.1/common","1.20.1/common","26.1.2/common","1.20.4/common"],"note":""}
 {"name":"VeinMiner Hotkey","mr":24,"cf":null,"modid":"","license":"LGPL-3.0-only","source":"https://github.com/MiraculixxT/Veinminer","status":"todo","targets":[],"note":""}
 {"name":"ModernFix","mr":25,"cf":23,"modid":"modernfix","license":"LGPL-3.0-only","source":"https://github.com/embeddedt/ModernFix","status":"skipped","targets":[],"note":"no-preferences"}
@@ -43,48 +43,48 @@
 {"name":"Sound Physics Remastered","mr":43,"cf":107,"modid":"","license":"GPL-3.0-only","source":"https://github.com/henkelmax/sound-physics-remastered","status":"todo","targets":[],"note":""}
 {"name":"CreativeCore","mr":44,"cf":37,"modid":"creativecore","license":"LGPL-3.0-only","source":"https://github.com/CreativeMD/CreativeCore","status":"mapped","targets":["1.21.1/fabric","26.1.2/fabric"],"note":""}
 {"name":"Kotlin for Forge","mr":45,"cf":54,"modid":"kotlinforforge","license":"LGPL-2.1-only","source":"https://github.com/thedarkcolour/KotlinForForge","status":"skipped","targets":[],"note":"no-file"}
-{"name":"Chat Heads","mr":46,"cf":147,"modid":"","license":"MPL-2.0","source":"https://github.com/dzwdz/chat_heads","status":"todo","targets":[],"note":""}
-{"name":"Melody","mr":47,"cf":99,"modid":"","license":"MIT","source":"https://github.com/Keksuccino/Melody","status":"todo","targets":[],"note":""}
-{"name":"oωo (owo-lib)","mr":48,"cf":null,"modid":"","license":"MIT","source":"https://github.com/glisco03/owo-lib","status":"todo","targets":[],"note":""}
+{"name":"Chat Heads","mr":46,"cf":147,"modid":"chat_heads","license":"MPL-2.0","source":"https://github.com/dzwdz/chat_heads","status":"mapped","targets":["1.20.4/common","1.21.1/common","26.1.2/common"],"note":""}
+{"name":"Melody","mr":47,"cf":99,"modid":"melody","license":"MIT","source":"https://github.com/Keksuccino/Melody","status":"skipped","targets":[],"note":"no-file"}
+{"name":"oωo (owo-lib)","mr":48,"cf":null,"modid":"owo","license":"MIT","source":"https://github.com/glisco03/owo-lib","status":"skipped","targets":[],"note":"no-file"}
 {"name":"BadOptimizations","mr":49,"cf":null,"modid":"","license":"ISC","source":"https://github.com/imthosea/BadOptimizations/","status":"todo","targets":[],"note":""}
 {"name":"Essential Mod","mr":50,"cf":170,"modid":"","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/EssentialGG/Essential","status":"todo","targets":[],"note":""}
-{"name":"Bookshelf","mr":51,"cf":4,"modid":"","license":"LGPL-2.1-only","source":"https://github.com/Darkhax-Minecraft/Bookshelf","status":"todo","targets":[],"note":""}
-{"name":"Fzzy Config","mr":52,"cf":null,"modid":"","license":"LicenseRef-TDL-M","source":"https://github.com/fzzyhmstrs/fconfig","status":"todo","targets":[],"note":""}
+{"name":"Bookshelf","mr":51,"cf":4,"modid":"bookshelf","license":"LGPL-2.1-only","source":"https://github.com/Darkhax-Minecraft/Bookshelf","status":"skipped","targets":[],"note":"no-file"}
+{"name":"Fzzy Config","mr":52,"cf":null,"modid":"fzzy_config","license":"LicenseRef-TDL-M","source":"https://github.com/fzzyhmstrs/fconfig","status":"skipped","targets":[],"note":"format"}
 {"name":"Krypton","mr":53,"cf":null,"modid":"","license":"LGPL-3.0-only","source":"https://github.com/astei/krypton","status":"todo","targets":[],"note":""}
 {"name":"Indium","mr":54,"cf":null,"modid":"","license":"Apache-2.0","source":"https://github.com/comp500/Indium","status":"todo","targets":[],"note":""}
-{"name":"Language Reload","mr":55,"cf":null,"modid":"","license":"MIT","source":"https://github.com/Jerozgen/LanguageReload","status":"todo","targets":[],"note":""}
-{"name":"TerraBlender","mr":56,"cf":97,"modid":"","license":"LGPL-3.0-only","source":"https://github.com/Glitchfiend/TerraBlender/","status":"todo","targets":[],"note":""}
-{"name":"Clumps","mr":57,"cf":8,"modid":"","license":"MIT","source":"https://github.com/jaredlll08/Clumps","status":"todo","targets":[],"note":""}
-{"name":"Moonlight Lib","mr":58,"cf":14,"modid":"","license":"LicenseRef-LGPL-with-additional-dependency-clause","source":"https://github.com/MehVahdJukaar/Moonlight/tree/multi-loader","status":"todo","targets":[],"note":""}
-{"name":"Searchables","mr":59,"cf":75,"modid":"","license":"MIT","source":"https://github.com/jaredlll08/searchables","status":"todo","targets":[],"note":""}
-{"name":"Controlling","mr":60,"cf":6,"modid":"","license":"MIT","source":"https://github.com/jaredlll08/Controlling","status":"todo","targets":[],"note":""}
+{"name":"Language Reload","mr":55,"cf":null,"modid":"languagereload","license":"MIT","source":"https://github.com/Jerozgen/LanguageReload","status":"mapped","targets":["1.20.1/fabric","1.20.4/fabric","1.21.1/fabric","26.1.2/fabric"],"note":""}
+{"name":"TerraBlender","mr":56,"cf":97,"modid":"terrablender","license":"LGPL-3.0-only","source":"https://github.com/Glitchfiend/TerraBlender/","status":"skipped","targets":[],"note":"no-preferences"}
+{"name":"Clumps","mr":57,"cf":8,"modid":"clumps","license":"MIT","source":"https://github.com/jaredlll08/Clumps","status":"skipped","targets":[],"note":"no-file"}
+{"name":"Moonlight Lib","mr":58,"cf":14,"modid":"moonlight","license":"LicenseRef-LGPL-with-additional-dependency-clause","source":"https://github.com/MehVahdJukaar/Moonlight/tree/multi-loader","status":"blocked","targets":[],"note":"1.20.4 NeoForge crashed twice alone accessing AxeItem.STRIPPABLES"}
+{"name":"Searchables","mr":59,"cf":75,"modid":"searchables","license":"MIT","source":"https://github.com/jaredlll08/searchables","status":"skipped","targets":[],"note":"no-file"}
+{"name":"Controlling","mr":60,"cf":6,"modid":"controlling","license":"MIT","source":"https://github.com/jaredlll08/Controlling","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Concurrent Chunk Management Engine (Fabric)","mr":61,"cf":null,"modid":"","license":"LGPL-3.0-only","source":"https://github.com/RelativityMC/C2ME-fabric","status":"todo","targets":[],"note":""}
-{"name":"Shulker Box Tooltip","mr":62,"cf":null,"modid":"","license":"MIT","source":"https://github.com/MisterPeModder/ShulkerBoxTooltip","status":"todo","targets":[],"note":""}
+{"name":"Shulker Box Tooltip","mr":62,"cf":null,"modid":"shulkerboxtooltip","license":"MIT","source":"https://github.com/MisterPeModder/ShulkerBoxTooltip","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Inventory Profiles Next","mr":63,"cf":null,"modid":"","license":"AGPL-3.0-or-later","source":"https://codeberg.org/Inventory-Profiles-Next-Mod/IPN","status":"todo","targets":[],"note":""}
-{"name":"AmbientSounds","mr":64,"cf":125,"modid":"","license":"LGPL-3.0-only","source":"https://github.com/CreativeMD/AmbientSounds","status":"todo","targets":[],"note":""}
-{"name":"Presence Footsteps","mr":65,"cf":null,"modid":"","license":"LicenseRef-Polyform-Shield-1.0","source":"https://github.com/Sollace/Presence-Footsteps","status":"todo","targets":[],"note":""}
+{"name":"AmbientSounds","mr":64,"cf":125,"modid":"ambientsounds","license":"LGPL-3.0-only","source":"https://github.com/CreativeMD/AmbientSounds","status":"skipped","targets":[],"note":"no-file"}
+{"name":"Presence Footsteps","mr":65,"cf":null,"modid":"presencefootsteps","license":"LicenseRef-Polyform-Shield-1.0","source":"https://github.com/Sollace/Presence-Footsteps","status":"mapped","targets":["1.20.4/fabric","1.21.1/fabric","26.1.2/fabric"],"note":""}
 {"name":"Debugify","mr":66,"cf":null,"modid":"","license":"LGPL-3.0-only","source":"https://github.com/isXander/Debugify/","status":"todo","targets":[],"note":""}
-{"name":"Enchantment Descriptions","mr":67,"cf":17,"modid":"","license":"LGPL-2.1-only","source":"https://github.com/Darkhax-Minecraft/Enchantment-Descriptions","status":"todo","targets":[],"note":""}
+{"name":"Enchantment Descriptions","mr":67,"cf":17,"modid":"enchdesc","license":"LGPL-2.1-only","source":"https://github.com/Darkhax-Minecraft/Enchantment-Descriptions","status":"mapped","targets":["1.20.4/common","1.21.1/common","26.1.2/common"],"note":""}
 {"name":"MaLiLib","mr":68,"cf":null,"modid":"","license":"LGPL-3.0-only","source":"https://github.com/maruohon/malilib/","status":"todo","targets":[],"note":""}
 {"name":"Distant Horizons","mr":69,"cf":null,"modid":"","license":"LGPL-3.0-only","source":"https://gitlab.com/distant-horizons-team/distant-horizons","status":"todo","targets":[],"note":""}
 {"name":"Biomes O' Plenty","mr":70,"cf":35,"modid":"","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/Glitchfiend/BiomesOPlenty","status":"todo","targets":[],"note":""}
 {"name":"Oculus","mr":71,"cf":77,"modid":"","license":"LGPL-3.0-only","source":"https://github.com/Asek3/Oculus","status":"todo","targets":[],"note":""}
-{"name":"Iceberg","mr":72,"cf":85,"modid":"","license":"CC-BY-NC-ND-4.0","source":"https://github.com/AHilyard/Iceberg/","status":"todo","targets":[],"note":""}
+{"name":"Iceberg","mr":72,"cf":85,"modid":"iceberg","license":"CC-BY-NC-ND-4.0","source":"https://github.com/AHilyard/Iceberg/","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Memory Leak Fix","mr":73,"cf":null,"modid":"","license":"LGPL-2.1-only","source":"https://github.com/fxmorin/memoryLeakFix","status":"todo","targets":[],"note":""}
 {"name":"Embeddium","mr":74,"cf":null,"modid":"","license":"LGPL-3.0-only","source":"https://github.com/FiniteReality/embeddium","status":"todo","targets":[],"note":""}
-{"name":"Resourceful Lib","mr":75,"cf":68,"modid":"","license":"MIT","source":"https://github.com/Team-Resourceful/ResourcefulLib","status":"todo","targets":[],"note":""}
-{"name":"Patchouli","mr":76,"cf":15,"modid":"","license":"CC-BY-NC-SA-3.0","source":"https://github.com/VazkiiMods/Patchouli/","status":"todo","targets":[],"note":""}
-{"name":"YUNG's API","mr":77,"cf":70,"modid":"","license":"LGPL-3.0-only","source":"https://github.com/YUNG-GANG/YUNGs-Mods","status":"todo","targets":[],"note":""}
+{"name":"Resourceful Lib","mr":75,"cf":68,"modid":"resourcefullib","license":"MIT","source":"https://github.com/Team-Resourceful/ResourcefulLib","status":"skipped","targets":[],"note":"no-file"}
+{"name":"Patchouli","mr":76,"cf":15,"modid":"patchouli","license":"CC-BY-NC-SA-3.0","source":"https://github.com/VazkiiMods/Patchouli/","status":"mapped","targets":["1.20.4/fabric","1.20.4/neoforge","1.21.1/fabric"],"note":""}
+{"name":"YUNG's API","mr":77,"cf":70,"modid":"yungsapi","license":"LGPL-3.0-only","source":"https://github.com/YUNG-GANG/YUNGs-Mods","status":"skipped","targets":[],"note":"no-file"}
 {"name":"libIPN","mr":78,"cf":null,"modid":"","license":"AGPL-3.0-or-later","source":"https://github.com/blackd/libIPN","status":"todo","targets":[],"note":""}
 {"name":"Cobblemon","mr":79,"cf":null,"modid":"","license":"MPL-2.0","source":"https://gitlab.com/cable-mc/cobblemon","status":"todo","targets":[],"note":""}
-{"name":"BetterF3","mr":80,"cf":null,"modid":"","license":"MIT","source":"https://github.com/TreyRuffy/BetterF3","status":"todo","targets":[],"note":""}
-{"name":"Papyrus Config Library","mr":81,"cf":66,"modid":"","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/SuperMartijn642/PapyrusConfigLibrary","status":"todo","targets":[],"note":""}
-{"name":"Curios API","mr":82,"cf":13,"modid":"","license":"LGPL-3.0-or-later","source":"https://github.com/TheIllusiveC4/Curios","status":"todo","targets":[],"note":""}
-{"name":"Cherished Worlds","mr":83,"cf":null,"modid":"","license":"LGPL-3.0-or-later","source":"https://github.com/illusivesoulworks/cherishedworlds/","status":"todo","targets":[],"note":""}
+{"name":"BetterF3","mr":80,"cf":null,"modid":"betterf3","license":"MIT","source":"https://github.com/TreyRuffy/BetterF3","status":"skipped","targets":[],"note":"no-file"}
+{"name":"Papyrus Config Library","mr":81,"cf":66,"modid":"papyrus","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/SuperMartijn642/PapyrusConfigLibrary","status":"mapped","targets":["1.21.1/common","26.1.2/common"],"note":""}
+{"name":"Curios API","mr":82,"cf":13,"modid":"curios","license":"LGPL-3.0-or-later","source":"https://github.com/TheIllusiveC4/Curios","status":"mapped","targets":["1.20.4/neoforge"],"note":""}
+{"name":"Cherished Worlds","mr":83,"cf":null,"modid":"cherishedworlds","license":"LGPL-3.0-or-later","source":"https://github.com/illusivesoulworks/cherishedworlds/","status":"skipped","targets":[],"note":"no-preferences"}
 {"name":"Model Gap Fix","mr":84,"cf":null,"modid":"","license":"GPL-3.0-only","source":"https://github.com/MehVahdJukaar/modefix-multi","status":"todo","targets":[],"note":""}
 {"name":"[TaCZ] Timeless and Classics Zero","mr":85,"cf":null,"modid":"","license":"GPL-3.0-only","source":"https://github.com/MCModderAnchor/TACZ","status":"todo","targets":[],"note":""}
-{"name":"CoroUtil","mr":86,"cf":118,"modid":"","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/Corosauce/CoroUtil","status":"todo","targets":[],"note":""}
-{"name":"MidnightLib","mr":87,"cf":null,"modid":"","license":"MIT","source":"https://github.com/TeamMidnightDust/MidnightLib","status":"todo","targets":[],"note":""}
+{"name":"CoroUtil","mr":86,"cf":118,"modid":"coroutil","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/Corosauce/CoroUtil","status":"skipped","targets":[],"note":"no-preferences"}
+{"name":"MidnightLib","mr":87,"cf":null,"modid":"midnightlib","license":"MIT","source":"https://github.com/TeamMidnightDust/MidnightLib","status":"mapped","targets":["1.20.1/common","1.20.4/common","1.21.1/common","26.1.2/common"],"note":""}
 {"name":"Packet Fixer","mr":88,"cf":168,"modid":"","license":"MIT","source":"https://github.com/TonimatasDEV/PacketFixer","status":"todo","targets":[],"note":""}
 {"name":"Forgified Fabric API","mr":89,"cf":null,"modid":"","license":"Apache-2.0","source":"https://github.com/Sinytra/ForgifiedFabricAPI","status":"todo","targets":[],"note":""}
 {"name":"EMI","mr":90,"cf":null,"modid":"","license":"MIT","source":"https://github.com/emilyploszaj/emi/","status":"todo","targets":[],"note":""}

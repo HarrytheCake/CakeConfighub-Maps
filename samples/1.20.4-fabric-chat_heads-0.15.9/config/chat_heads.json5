@@ -1,0 +1,9 @@
+{
+  "renderPosition": "BEFORE_NAME",
+  "threeDeeNess": 0.0,
+  "senderDetection": "UUID_AND_HEURISTIC",
+  "offsetNonPlayerText": true,
+  "smartHeuristics": true,
+  "handleSystemMessages": true,
+  "drawShadow": true
+}
