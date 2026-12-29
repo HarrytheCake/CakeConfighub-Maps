@@ -1,8 +1,12 @@
 mode = "fancy"
 [light_sources]
-	water_sensitive_check = false
-	block_entities = true
 	entities = true
 	self = true
-	tnt = "simple"
+	water_sensitive_check = true
 	creeper = "simple"
+	tnt = "off"
+	beam = true
+	firefly = true
+	guardian_laser = true
+	sonic_boom = true
+	glowing_effect = true

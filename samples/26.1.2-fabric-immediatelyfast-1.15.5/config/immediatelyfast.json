@@ -1,0 +1,10 @@
+{
+  "enhanced_batching": true,
+  "font_atlas_resizing": true,
+  "map_atlas_generation": true,
+  "skip_text_translucency_sorting": true,
+  "fast_text_lookup": true,
+  "avoid_redundant_framebuffer_switching": true,
+  "experimental_disable_resource_pack_conflict_handling": false,
+  "experimental_sign_text_buffering": false
+}

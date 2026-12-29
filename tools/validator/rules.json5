@@ -86,6 +86,7 @@
 
   // Setting ids that must be device-only (they follow the PC's hardware), as globs.
   deviceOnly: [
+    "entityculling:forceDisplayCulling", "fabric-api:ambient-occlusion-mode",
     "entity_model_features:sodiumFastVertexWriting", "entity_model_features:animationFrameSkipDuringIrisShadowPass",
     "yet_another_config_lib_v3:preloadComplexImageFormats",
     "sodium:*", "iris:maxShadowRenderDistance",
@@ -130,6 +131,7 @@
 
   // Setting ids only one mod version has (so they meet no other sample). Checked by hand when this list changes.
   singleIds: [
+    { id: "lambdynlights:light_sources.block_entities", why: "Only bundled 1.20.4 for 2.3 has this switch in a clean install." },
     { id: "betterpingdisplay:pingTextFormatString", why: "read only by CakeConfighub's bundled 1.20.4 map; no community map reads it" },
     { id: "modmenu:update_channel", why: "Mod Menu 11+ (1.21.1); the 1.21.11 sample that also had it was a shipped copy, removed 2026-12-10" },
     { id: "continuity:use_manual_culling", why: "early Continuity 3.0 builds only (1.20.1)" },

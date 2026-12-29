@@ -1,0 +1,20 @@
+{
+  "general": {
+    "previewOverlay": true,
+    "displayTooltip": true,
+    "displayBlocks": true,
+    "displayEntities": true,
+    "displayBosses": true,
+    "hideFromDebug": true,
+    "hideFromTabList": true,
+    "enableTextToSpeech": false,
+    "itemModNameTooltip": true,
+    "builtinCamouflage": true
+  },
+  "overlay": {
+    "overlaySquare": false,
+    "flipMainHand": false,
+    "alpha": 0.7,
+    "animation": true
+  }
+}
