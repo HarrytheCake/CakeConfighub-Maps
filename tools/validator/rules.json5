@@ -86,6 +86,8 @@
 
   // Setting ids that must be device-only (they follow the PC's hardware), as globs.
   deviceOnly: [
+    "entity_model_features:sodiumFastVertexWriting", "entity_model_features:animationFrameSkipDuringIrisShadowPass",
+    "yet_another_config_lib_v3:preloadComplexImageFormats",
     "sodium:*", "iris:maxShadowRenderDistance",
     "immediatelyfast:font_atlas_resizing", "immediatelyfast:map_atlas_generation", "immediatelyfast:hud_batching",
     "immediatelyfast:fast_*", "immediatelyfast:experimental_*", "immediatelyfast:enhanced_batching", "immediatelyfast:skip_*",

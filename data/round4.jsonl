@@ -1,48 +1,48 @@
 {"name":"Fabric API","mr":1,"cf":30,"modid":"","license":"Apache-2.0","source":"https://github.com/FabricMC/fabric-api","status":"todo","targets":[],"note":""}
 {"name":"Sodium","mr":2,"cf":92,"modid":"","license":"LicenseRef-Polyform-Shield-1.0.0","source":"https://github.com/CaffeineMC/sodium","status":"todo","targets":[],"note":""}
-{"name":"Iris Shaders","mr":3,"cf":116,"modid":"","license":"LGPL-3.0-only","source":"https://github.com/IrisShaders/Iris","status":"todo","targets":[],"note":""}
+{"name":"Iris Shaders","mr":3,"cf":116,"modid":"iris","license":"LGPL-3.0-only","source":"https://github.com/IrisShaders/Iris","status":"covered","targets":["1.21.1/common","1.20.1/common","26.1.2/common","1.20.4/common"],"note":""}
 {"name":"Entity Culling","mr":4,"cf":31,"modid":"","license":"LicenseRef-tr7zw-Protective-License","source":"https://github.com/tr7zw/EntityCulling","status":"todo","targets":[],"note":""}
-{"name":"Cloth Config API","mr":5,"cf":7,"modid":"","license":"LGPL-3.0-only","source":"https://github.com/shedaniel/ClothConfig/","status":"todo","targets":[],"note":""}
-{"name":"FerriteCore","mr":6,"cf":49,"modid":"","license":"MIT","source":"https://github.com/malte0811/FerriteCore","status":"todo","targets":[],"note":""}
+{"name":"Cloth Config API","mr":5,"cf":7,"modid":"cloth_config","license":"LGPL-3.0-only","source":"https://github.com/shedaniel/ClothConfig/","status":"skipped","targets":[],"note":"no-file"}
+{"name":"FerriteCore","mr":6,"cf":49,"modid":"ferritecore","license":"MIT","source":"https://github.com/malte0811/FerriteCore","status":"skipped","targets":[],"note":"no-preferences"}
 {"name":"Mod Menu","mr":7,"cf":null,"modid":"","license":"MIT","source":"https://github.com/TerraformersMC/ModMenu","status":"todo","targets":[],"note":""}
-{"name":"Lithium","mr":8,"cf":null,"modid":"","license":"LGPL-3.0-only","source":"https://github.com/caffeinemc/lithium-fabric","status":"todo","targets":[],"note":""}
+{"name":"Lithium","mr":8,"cf":null,"modid":"lithium","license":"LGPL-3.0-only","source":"https://github.com/caffeinemc/lithium-fabric","status":"skipped","targets":[],"note":"no-preferences"}
 {"name":"ImmediatelyFast","mr":9,"cf":58,"modid":"","license":"LGPL-3.0-or-later","source":"https://github.com/RaphiMC/ImmediatelyFast","status":"todo","targets":[],"note":""}
-{"name":"YetAnotherConfigLib (YACL)","mr":10,"cf":127,"modid":"","license":"LGPL-3.0-or-later","source":"https://github.com/isXander/YetAnotherConfigLib","status":"todo","targets":[],"note":""}
+{"name":"YetAnotherConfigLib (YACL)","mr":10,"cf":127,"modid":"yet_another_config_lib_v3","license":"LGPL-3.0-or-later","source":"https://github.com/isXander/YetAnotherConfigLib","status":"mapped","targets":["1.21.1/common","26.1.2/common"],"note":""}
 {"name":"Fabric Language Kotlin","mr":11,"cf":null,"modid":"","license":"Apache-2.0","source":"https://github.com/FabricMC/fabric-language-kotlin/","status":"todo","targets":[],"note":""}
 {"name":"Xaero's Minimap","mr":12,"cf":21,"modid":"","license":"LicenseRef-All-Rights-Reserved","source":"","status":"todo","targets":[],"note":""}
-{"name":"[ETF] Entity Texture Features","mr":13,"cf":94,"modid":"","license":"LGPL-3.0-only","source":"https://github.com/Traben-0/Entity_Texture_Features","status":"todo","targets":[],"note":""}
+{"name":"[ETF] Entity Texture Features","mr":13,"cf":94,"modid":"entity_texture_features","license":"LGPL-3.0-only","source":"https://github.com/Traben-0/Entity_Texture_Features","status":"mapped","targets":["1.21.1/common","1.20.1/common","26.1.2/common","1.20.4/common"],"note":""}
 {"name":"VeinMiner","mr":14,"cf":null,"modid":"","license":"AGPL-3.0-only","source":"https://github.com/MiraculixxT/Veinminer","status":"todo","targets":[],"note":""}
-{"name":"Architectury API","mr":15,"cf":10,"modid":"","license":"LGPL-3.0-only","source":"https://github.com/architectury/architectury","status":"todo","targets":[],"note":""}
+{"name":"Architectury API","mr":15,"cf":10,"modid":"architectury","license":"LGPL-3.0-only","source":"https://github.com/architectury/architectury","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Sodium Extra","mr":16,"cf":null,"modid":"","license":"LGPL-3.0-only","source":"https://github.com/FlashyReese/sodium-extra-fabric","status":"todo","targets":[],"note":""}
-{"name":"[EMF] Entity Model Features","mr":17,"cf":109,"modid":"","license":"LGPL-3.0-only","source":"https://github.com/Traben-0/Entity_Model_Features","status":"todo","targets":[],"note":""}
+{"name":"[EMF] Entity Model Features","mr":17,"cf":109,"modid":"entity_model_features","license":"LGPL-3.0-only","source":"https://github.com/Traben-0/Entity_Model_Features","status":"mapped","targets":["1.21.1/common","1.20.1/common","26.1.2/common","1.20.4/common"],"note":""}
 {"name":"Xaero's World Map","mr":18,"cf":40,"modid":"","license":"LicenseRef-All-Rights-Reserved","source":"","status":"todo","targets":[],"note":""}
 {"name":"AppleSkin","mr":19,"cf":5,"modid":"","license":"Unlicense","source":"https://github.com/squeek502/AppleSkin","status":"todo","targets":[],"note":""}
-{"name":"Not Enough Animations","mr":20,"cf":83,"modid":"","license":"LicenseRef-tr7zw-Protective-License","source":"https://github.com/tr7zw/NotEnoughAnimations","status":"todo","targets":[],"note":""}
+{"name":"Not Enough Animations","mr":20,"cf":83,"modid":"notenoughanimations","license":"LicenseRef-tr7zw-Protective-License","source":"https://github.com/tr7zw/NotEnoughAnimations","status":"mapped","targets":["1.21.1/common","1.20.1/common","26.1.2/common","1.20.4/common"],"note":""}
 {"name":"Reese's Sodium Options","mr":21,"cf":null,"modid":"","license":"MIT","source":"https://github.com/FlashyReese/reeses-sodium-options","status":"todo","targets":[],"note":""}
 {"name":"Just Enough Items (JEI)","mr":22,"cf":1,"modid":"","license":"MIT","source":"https://github.com/mezz/JustEnoughItems","status":"todo","targets":[],"note":""}
-{"name":"3D Skin Layers","mr":23,"cf":152,"modid":"","license":"LicenseRef-tr7zw-Protective-License","source":"https://github.com/tr7zw/3d-skin-layers","status":"todo","targets":[],"note":""}
+{"name":"3D Skin Layers","mr":23,"cf":152,"modid":"skinlayers3d","license":"LicenseRef-tr7zw-Protective-License","source":"https://github.com/tr7zw/3d-skin-layers","status":"mapped","targets":["1.21.1/common","1.20.1/common","26.1.2/common","1.20.4/common"],"note":""}
 {"name":"VeinMiner Hotkey","mr":24,"cf":null,"modid":"","license":"LGPL-3.0-only","source":"https://github.com/MiraculixxT/Veinminer","status":"todo","targets":[],"note":""}
-{"name":"ModernFix","mr":25,"cf":23,"modid":"","license":"LGPL-3.0-only","source":"https://github.com/embeddedt/ModernFix","status":"todo","targets":[],"note":""}
+{"name":"ModernFix","mr":25,"cf":23,"modid":"modernfix","license":"LGPL-3.0-only","source":"https://github.com/embeddedt/ModernFix","status":"skipped","targets":[],"note":"no-preferences"}
 {"name":"Continuity","mr":26,"cf":null,"modid":"","license":"LGPL-3.0-only","source":"https://github.com/PepperCode1/Continuity","status":"todo","targets":[],"note":""}
-{"name":"Geckolib","mr":27,"cf":3,"modid":"","license":"MIT","source":"https://github.com/bernie-g/geckolib","status":"todo","targets":[],"note":""}
+{"name":"Geckolib","mr":27,"cf":3,"modid":"geckolib","license":"MIT","source":"https://github.com/bernie-g/geckolib","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Text Placeholder API","mr":28,"cf":null,"modid":"","license":"LGPL-3.0-only","source":"https://github.com/Patbox/TextPlaceholderAPI","status":"todo","targets":[],"note":""}
 {"name":"Simple Voice Chat","mr":29,"cf":134,"modid":"","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/henkelmax/simple-voice-chat","status":"todo","targets":[],"note":""}
 {"name":"More Culling","mr":30,"cf":null,"modid":"","license":"GPL-3.0-only","source":"https://github.com/fxmorin/moreculling","status":"todo","targets":[],"note":""}
 {"name":"Jade 🔍","mr":31,"cf":18,"modid":"","license":"CC-BY-NC-SA-4.0","source":"https://github.com/Snownee/Jade","status":"todo","targets":[],"note":""}
 {"name":"Zoomify (Zoom)","mr":32,"cf":null,"modid":"","license":"LGPL-3.0-only","source":"https://github.com/isXander/Zoomify","status":"todo","targets":[],"note":""}
-{"name":"Dynamic FPS","mr":33,"cf":null,"modid":"","license":"MIT","source":"https://go.lostluma.net/dynamic-fps-source","status":"todo","targets":[],"note":""}
-{"name":"Forge Config API Port","mr":34,"cf":null,"modid":"","license":"MPL-2.0","source":"https://github.com/Fuzss/forgeconfigapiport","status":"todo","targets":[],"note":""}
-{"name":"Collective","mr":35,"cf":19,"modid":"","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/Serilum/Collective","status":"todo","targets":[],"note":""}
+{"name":"Dynamic FPS","mr":33,"cf":null,"modid":"dynamic_fps","license":"MIT","source":"https://go.lostluma.net/dynamic-fps-source","status":"blocked","targets":[],"note":"needs settings screen"}
+{"name":"Forge Config API Port","mr":34,"cf":null,"modid":"forgeconfigapiport","license":"MPL-2.0","source":"https://github.com/Fuzss/forgeconfigapiport","status":"skipped","targets":[],"note":"no-file"}
+{"name":"Collective","mr":35,"cf":19,"modid":"collective","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/Serilum/Collective","status":"mapped","targets":["1.21.1/common","1.20.1/common","26.1.2/common"],"note":""}
 {"name":"FancyMenu","mr":36,"cf":38,"modid":"","license":"LicenseRef-DSMSLv3.1","source":"https://github.com/Keksuccino/FancyMenu","status":"todo","targets":[],"note":""}
-{"name":"Puzzles Lib","mr":37,"cf":42,"modid":"","license":"MPL-2.0","source":"https://github.com/Fuzss/puzzleslib","status":"todo","targets":[],"note":""}
-{"name":"Konkrete","mr":38,"cf":44,"modid":"","license":"Apache-2.0","source":"https://github.com/Keksuccino/Konkrete","status":"todo","targets":[],"note":""}
+{"name":"Puzzles Lib","mr":37,"cf":42,"modid":"puzzleslib","license":"MPL-2.0","source":"https://github.com/Fuzss/puzzleslib","status":"skipped","targets":[],"note":"no-file"}
+{"name":"Konkrete","mr":38,"cf":44,"modid":"konkrete","license":"Apache-2.0","source":"https://github.com/Keksuccino/Konkrete","status":"skipped","targets":[],"note":"no-preferences"}
 {"name":"Mouse Tweaks","mr":39,"cf":2,"modid":"","license":"BSD-3-Clause","source":"https://github.com/YaLTeR/MouseTweaks","status":"todo","targets":[],"note":""}
-{"name":"Balm","mr":40,"cf":20,"modid":"","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/TwelveIterations/Balm","status":"todo","targets":[],"note":""}
+{"name":"Balm","mr":40,"cf":20,"modid":"balm","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/TwelveIterations/Balm","status":"skipped","targets":[],"note":"no-preferences"}
 {"name":"LambDynamicLights - Dynamic Lights","mr":41,"cf":null,"modid":"","license":"LicenseRef-Lambda-License","source":"https://github.com/LambdAurora/LambDynamicLights","status":"todo","targets":[],"note":""}
 {"name":"No Chat Reports","mr":42,"cf":null,"modid":"","license":"WTFPL","source":"https://github.com/Aizistral-Studios/No-Chat-Reports","status":"todo","targets":[],"note":""}
 {"name":"Sound Physics Remastered","mr":43,"cf":107,"modid":"","license":"GPL-3.0-only","source":"https://github.com/henkelmax/sound-physics-remastered","status":"todo","targets":[],"note":""}
-{"name":"CreativeCore","mr":44,"cf":37,"modid":"","license":"LGPL-3.0-only","source":"https://github.com/CreativeMD/CreativeCore","status":"todo","targets":[],"note":""}
-{"name":"Kotlin for Forge","mr":45,"cf":54,"modid":"","license":"LGPL-2.1-only","source":"https://github.com/thedarkcolour/KotlinForForge","status":"todo","targets":[],"note":""}
+{"name":"CreativeCore","mr":44,"cf":37,"modid":"creativecore","license":"LGPL-3.0-only","source":"https://github.com/CreativeMD/CreativeCore","status":"mapped","targets":["1.21.1/fabric","26.1.2/fabric"],"note":""}
+{"name":"Kotlin for Forge","mr":45,"cf":54,"modid":"kotlinforforge","license":"LGPL-2.1-only","source":"https://github.com/thedarkcolour/KotlinForForge","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Chat Heads","mr":46,"cf":147,"modid":"","license":"MPL-2.0","source":"https://github.com/dzwdz/chat_heads","status":"todo","targets":[],"note":""}
 {"name":"Melody","mr":47,"cf":99,"modid":"","license":"MIT","source":"https://github.com/Keksuccino/Melody","status":"todo","targets":[],"note":""}
 {"name":"oωo (owo-lib)","mr":48,"cf":null,"modid":"","license":"MIT","source":"https://github.com/glisco03/owo-lib","status":"todo","targets":[],"note":""}
