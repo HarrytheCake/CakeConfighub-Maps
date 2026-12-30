@@ -1,0 +1,7 @@
+{
+  mc: "26.1.2",
+  loader: "fabric",
+  mod: "naturescompass",
+  version: "26.1-2.5.1-fabric",
+  source: "Written by the mod itself in a throwaway 26.1.2 fabric instance; comments and lists stripped.",
+}

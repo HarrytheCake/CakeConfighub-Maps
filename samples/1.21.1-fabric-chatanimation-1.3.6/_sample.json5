@@ -1,0 +1,7 @@
+{
+  mc: "1.21.1",
+  loader: "fabric",
+  mod: "chatanimation",
+  version: "1.3.6",
+  source: "Written by the mod itself in a throwaway 1.21.1 fabric instance; comments and lists stripped.",
+}

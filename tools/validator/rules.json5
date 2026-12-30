@@ -86,6 +86,9 @@
 
   // Setting ids that must be device-only (they follow the PC's hardware), as globs.
   deviceOnly: [
+    "sound_physics_remastered:reverb_gain", "visuality:waterCircles.density", "visuality:waterCircles.radius",
+    "fallingleaves:startingSpawnRadius", "cwb:preferredFullscreenMode", "cwb:useDelayedFullscreen",
+    "cwb:useScaledFramebuffer", "cwb:autoHideDock", "cwb:autoHideMenuBar",
     "entityculling:forceDisplayCulling", "fabric-api:ambient-occlusion-mode",
     "entity_model_features:sodiumFastVertexWriting", "entity_model_features:animationFrameSkipDuringIrisShadowPass",
     "yet_another_config_lib_v3:preloadComplexImageFormats",
@@ -131,6 +134,7 @@
 
   // Setting ids only one mod version has (so they meet no other sample). Checked by hand when this list changes.
   singleIds: [
+    { id: "betteradvancements:keepAdvancementsTitle", why: "Only 26.1.2 NeoForge writes the title visibility switch." },
     { id: "lambdynlights:light_sources.block_entities", why: "Only bundled 1.20.4 for 2.3 has this switch in a clean install." },
     { id: "betterpingdisplay:pingTextFormatString", why: "read only by CakeConfighub's bundled 1.20.4 map; no community map reads it" },
     { id: "modmenu:update_channel", why: "Mod Menu 11+ (1.21.1); the 1.21.11 sample that also had it was a shipped copy, removed 2026-12-10" },

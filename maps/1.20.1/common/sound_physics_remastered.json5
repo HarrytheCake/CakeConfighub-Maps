@@ -16,7 +16,7 @@
     { key: "enabled", type: "bool" },
     { key: "attenuation_factor", type: "float" },
     { key: "reverb_attenuation_distance", type: "float" },
-    { key: "reverb_gain", type: "float" },
+    { key: "reverb_gain", type: "float", device: true },
     { key: "reverb_brightness", type: "float" },
     { key: "reverb_distance", type: "float" },
     { key: "block_absorption", type: "float" },

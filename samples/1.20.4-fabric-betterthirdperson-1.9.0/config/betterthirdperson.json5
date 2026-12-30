@@ -1,0 +1,7 @@
+{
+  "followYaw": 45,
+  "freeCameraDuringElytraFlight": false,
+  "skipThirdPersonFrontView": false,
+  "playerRotationSpeed": 50,
+  "pitchChangeSpeed": 65
+}
