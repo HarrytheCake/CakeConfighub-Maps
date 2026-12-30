@@ -1,0 +1,7 @@
+{
+  mc: "1.21.1",
+  loader: "fabric",
+  mod: "roughlyenoughitems",
+  version: "16.0.799",
+  source: "Written by the mod itself in a throwaway 1.21.1 fabric instance; comments and lists stripped.",
+}

@@ -1,0 +1,36 @@
+{
+  "repeaterUseSoundEffect": {
+    "shouldPlay": true,
+    "enabledDynamic": true
+  },
+  "jukeboxUseSoundEffect": {
+    "shouldPlay": true
+  },
+  "daylightDetectorUseSoundEffect": {
+    "shouldPlay": true
+  },
+  "furnaceMinecartFuelSoundEffect": {
+    "shouldPlay": true
+  },
+  "swordSwooshSoundEffect": {
+    "shouldPlay": true
+  },
+  "frostWalkerSoundEffect": {
+    "shouldPlay": true
+  },
+  "leadSnappingSoundEffect": {
+    "shouldPlay": true
+  },
+  "bowPullSoundEffect": {
+    "shouldPlay": true
+  },
+  "plantPotFillSoundEffect": {
+    "shouldPlay": true,
+    "enabledDynamic": true
+  },
+  "cakeEatSoundEffect": {
+    "shouldPlay": true
+  },
+  "enableEnderpearlVariety": true,
+  "disableBlocksEntirely": false
+}

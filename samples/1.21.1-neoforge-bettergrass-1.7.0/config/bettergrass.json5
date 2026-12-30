@@ -1,0 +1,13 @@
+{
+  "betterGrassMode": "FANCY",
+  "resourcePackCompatibilityMode": true,
+  "grassBlocks": true,
+  "snowy": true,
+  "dirtPaths": true,
+  "farmLands": true,
+  "podzol": true,
+  "mycelium": true,
+  "crimsonNylium": true,
+  "warpedNylium": true,
+  "betterSnowMode": "LAMBDA"
+}

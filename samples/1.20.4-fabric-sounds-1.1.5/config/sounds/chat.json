@@ -1,0 +1,13 @@
+{
+  "typingSoundEffect": {
+    "shouldPlay": true
+  },
+  "messageSoundEffect": {
+    "shouldPlay": true
+  },
+  "mentionSoundEffect": {
+    "shouldPlay": true
+  },
+  "ignoreSystemChats": false,
+  "enableChatSoundCooldown": false
+}

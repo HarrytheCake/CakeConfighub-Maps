@@ -1,0 +1,12 @@
+enabledOnWindows = true
+enabledOnMacOS = false
+enabledOnLinux = true
+enabledOnOtherPlatforms = true
+aggressiveCaching = false
+flexibleThreading = true
+fullyBlockingMode = false
+eventPollingThreadPriority = 0
+[bufferedRawInput]
+	mouse = true
+	keyboard = false
+	messageOptimizationStrategy = "DEFAULT"

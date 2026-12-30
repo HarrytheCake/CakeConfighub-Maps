@@ -26,6 +26,8 @@
 
   // Plain switches or numbers whose key happens to contain one of the words above (id, why).
   allowedKeys: [
+    { id: "bettergrass:general.resourcePackCompatibilityMode", why: "Boolean compatibility switch with no pack name." },
+    { id: "bettergrass:general.blocks.dirtPaths", why: "Boolean controlling dirt path block rendering." },
     { id: "citresewn:broken_paths", why: "a bool: whether CIT Resewn accepts resource packs with broken paths; holds no path" },
     { id: "xaerominimap:waypoint_teleport_cross_dimension", why: "a bool: allow cross-dimension teleport from the waypoint menu" },
     { id: "xaerominimap:waypoint_partial_y_teleport", why: "a bool (old key partialYTeleportation); holds no command" },

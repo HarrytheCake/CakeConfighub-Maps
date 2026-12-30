@@ -1,0 +1,120 @@
+{
+  "general": {
+    "doEffectsInCreative": false
+  },
+  "handlers": {
+    "explosion": {
+      "enabled": true,
+      "dust": {
+        "disabled": false
+      },
+      "blur": {
+        "disabled": false
+      }
+    },
+    "potion": {
+      "enabled": true,
+      "potion": {
+        "disabled": false
+      }
+    },
+    "sand": {
+      "enabled": true,
+      "sand": {
+        "disabled": false
+      }
+    },
+    "splash": {
+      "enabled": true,
+      "blur": {
+        "disabled": false
+      }
+    },
+    "damage": {
+      "enabled": true,
+      "damaged": {
+        "disabled": false
+      },
+      "splatter": {
+        "disabled": false
+      },
+      "impact": {
+        "disabled": false
+      },
+      "slash": {
+        "disabled": false
+      },
+      "pierce": {
+        "disabled": false
+      },
+      "fire": {
+        "disabled": false
+      },
+      "waterDrown": {
+        "disabled": false
+      },
+      "lightning": {
+        "disabled": false
+      },
+      "freeze": {
+        "disabled": false
+      },
+      "flyIntoWall": {
+        "disabled": false
+      },
+      "heat": {
+        "disabled": false
+      },
+      "parasites": {
+        "disabled": false
+      },
+      "wither": {
+        "disabled": false
+      },
+      "tunnel": {
+        "disabled": false
+      }
+    },
+    "slender": {
+      "enabled": true,
+      "slender": {
+        "disabled": false
+      }
+    },
+    "saturation": {
+      "enabled": true,
+      "desaturate": {
+        "disabled": false
+      }
+    },
+    "heartbeat": {
+      "enabled": true,
+      "useHealthPercentage": false,
+      "lowhealth": {
+        "disabled": false
+      },
+      "blur": {
+        "disabled": false
+      }
+    },
+    "underwater": {
+      "enabled": false,
+      "blur": {
+        "disabled": false
+      }
+    },
+    "rain": {
+      "enabled": true,
+      "drop": {
+        "disabled": false
+      },
+      "amountDependOnAngle": true
+    },
+    "health": {
+      "enabled": false,
+      "impact": {
+        "disabled": false
+      }
+    }
+  }
+}
