@@ -1,0 +1,10 @@
+[General]
+invertShift = false
+invertClick = false
+[Render]
+labelRenderDistance = 25.0
+quantityRenderDistance = 10.0
+quantityFadeDistance = 4.0
+[Integration]
+enableWaila = true
+enableTheOneProbe = true

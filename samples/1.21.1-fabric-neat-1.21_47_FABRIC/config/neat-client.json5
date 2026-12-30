@@ -1,0 +1,18 @@
+{
+	"renderInF1": false,
+	"drawBackground": true,
+	"showAttributes": true,
+	"showArmor": true,
+	"groupArmor": true,
+	"colorByType": false,
+	"showMaxHP": true,
+	"showCurrentHP": true,
+	"showPercentage": true,
+	"showOnPassive": true,
+	"showOnPlayers": true,
+	"showOnBosses": true,
+	"showOnlyFocused": false,
+	"showFullHealth": true,
+	"showEntityName": true,
+	"nameTagRenderBehavior": "WHEN_NO_HEALTHBAR"
+}

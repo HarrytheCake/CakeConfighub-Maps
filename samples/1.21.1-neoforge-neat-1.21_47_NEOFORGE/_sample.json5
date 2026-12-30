@@ -1,0 +1,7 @@
+{
+  mc: "1.21.1",
+  loader: "neoforge",
+  mod: "neat",
+  version: "1.21-47-NEOFORGE",
+  source: "Written by the mod itself in a throwaway 1.21.1 neoforge instance; comments and lists stripped.",
+}
