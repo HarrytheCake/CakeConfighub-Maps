@@ -1,0 +1,13 @@
+[client]
+enableToolCycling = true
+disableScrollWheel = false
+enableLegacyGui = false
+obtainTips = true
+renderTools = true
+renderBackpackWithElytra = true
+disableBackpackRender = false
+
+[client.overlay]
+enableOverlay = true
+offsetX = 20
+offsetY = 30

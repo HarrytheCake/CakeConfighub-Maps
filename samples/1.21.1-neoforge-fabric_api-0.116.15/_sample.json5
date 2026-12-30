@@ -1,0 +1,7 @@
+{
+  mc: "1.21.1",
+  loader: "neoforge",
+  mod: "fabric_api",
+  version: "0.116.15+2.3.6+1.21.1",
+  source: "Written by the mod itself in a throwaway 1.21.1 neoforge instance; comments and lists stripped.",
+}

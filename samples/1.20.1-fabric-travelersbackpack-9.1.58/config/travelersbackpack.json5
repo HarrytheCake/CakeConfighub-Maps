@@ -1,0 +1,24 @@
+{
+  "client": {
+    "toolsOverlay": {
+      "showTooltip": false,
+      "displayEmptySlots": false,
+      "allowHotbarScrolling": false,
+      "renderBackpackIconInCenter": true,
+      "opacity": 0.75,
+      "offsetX": 0,
+      "offsetY": 0
+    },
+    "overlay": {
+      "enableOverlay": true,
+      "offsetX": 20,
+      "offsetY": 30
+    },
+    "showBackpackIconInInventory": true,
+    "enableToolCycling": true,
+    "disableScrollWheel": false,
+    "obtainTips": true,
+    "renderTools": true,
+    "showSupporterBadge": true
+  }
+}
