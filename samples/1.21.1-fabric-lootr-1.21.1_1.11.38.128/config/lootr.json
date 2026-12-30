@@ -1,0 +1,12 @@
+{
+  "client": {
+    "vanilla_textures": false,
+    "new_textures": true,
+    "unopened_particles": true,
+    "refresh_particles": true,
+    "decay_particles": true,
+    "display_toasts": true,
+    "notification_delay": 600,
+    "disable_notifications": false
+  }
+}

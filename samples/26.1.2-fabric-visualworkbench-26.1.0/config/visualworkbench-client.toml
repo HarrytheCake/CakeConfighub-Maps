@@ -1,0 +1,3 @@
+rotate_ingredients = "CLOSEST_PLAYER"
+result_rendering = true
+ingredient_rendering = "FLOATING"
