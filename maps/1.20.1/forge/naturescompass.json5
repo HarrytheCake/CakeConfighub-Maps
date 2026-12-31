@@ -14,7 +14,7 @@
   options: [
     { key: "Client.displayWithChatOpen", type: "bool" },
     { key: "Client.fixBiomeNames", type: "bool" },
-    { key: "Client.overlayLineOffset", type: "int" },
+    { key: "Client.overlayLineOffset", type: "int", min: 0, max: 50 },
     { key: "Client.overlaySide", type: "enum", values: ["LEFT", "RIGHT"] },
   ],
 }
