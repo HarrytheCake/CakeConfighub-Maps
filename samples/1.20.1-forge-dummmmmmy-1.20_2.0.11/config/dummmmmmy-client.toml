@@ -1,0 +1,8 @@
+[visuals]
+	animation_intensity = 0.75
+	show_hearths = false
+	damage_numbers = true
+	full_bright_damage_numbers = true
+	crit_mode = "COLOR_AND_MULTIPLIER"
+	hay_particles = true
+	texture = "DEFAULT"

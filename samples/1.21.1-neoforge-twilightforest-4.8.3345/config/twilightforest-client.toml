@@ -1,0 +1,17 @@
+silentCicadas = false
+silentCicadasOnHead = false
+screenShakingEffect = true
+rotateTrophyHeadsGui = true
+disableLockedBiomeToasts = false
+questRamWoolIndicator = true
+fortificationShieldIndicator = true
+cloudBlockPrecipitationDistance = -1
+prettifyOreMeterGui = true
+totemCharmAnimation = false
+firstPersonGloveOverlay = true
+
+["Item Display Modifier Settings"]
+	screenOffsetX = 4
+	screenOffsetY = 4
+	screenScale = 1.0
+	twentyFourHourFormat = false

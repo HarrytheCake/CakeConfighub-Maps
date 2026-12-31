@@ -1,0 +1,7 @@
+{
+  mc: "1.20.4",
+  loader: "neoforge",
+  mod: "configured",
+  version: "2.2.3",
+  source: "Written by the mod itself in a throwaway 1.20.4 neoforge instance; comments and lists stripped.",
+}

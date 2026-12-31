@@ -1,0 +1,7 @@
+{
+  mc: "1.20.1",
+  loader: "forge",
+  mod: "tconstruct",
+  version: "3.11.2.166",
+  source: "Written by the mod itself in a throwaway 1.20.1 forge instance; comments and lists stripped.",
+}

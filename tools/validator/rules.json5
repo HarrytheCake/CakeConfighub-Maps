@@ -88,6 +88,8 @@
 
   // Setting ids that must be device-only (they follow the PC's hardware), as globs.
   deviceOnly: [
+    "structure_gel:building_tool.thread_building_tool", "structure_gel:building_tool.max_clone_compile_time",
+    "blueprint:maxScreenShakers",
     "sound_physics_remastered:reverb_gain", "visuality:waterCircles.density", "visuality:waterCircles.radius",
     "fallingleaves:startingSpawnRadius", "cwb:preferredFullscreenMode", "cwb:useDelayedFullscreen",
     "cwb:useScaledFramebuffer", "cwb:autoHideDock", "cwb:autoHideMenuBar",
