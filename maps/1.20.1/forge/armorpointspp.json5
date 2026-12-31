@@ -4,11 +4,12 @@
 // Share map (hub: false): only CakeConfighub's shared settings use it, the hub page doesn't list it.
 // HUD bars and numbers for armour, toughness, health, absorption, tab-list hearts, text placement. Not mapped: the
 // text colours ("0xRRGGBB" text, not a colour format the maps read), the texture sheet name, debug.
+// Its version starts with Minecraft's (1.20-3.1.1), so the folder sets the range.
 // Samples: samples/1.20.1-forge-armorpointspp-3.1.1
 {
   format: 1,
   mod: "armorpointspp",
-  versions: ">=3.1 <3.2",
+  versions: "*",
   file: "config/armorpointspp-client.toml",
   type: "toml",
   hub: false,
