@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "almanac",
-  versions: ">=1.26.11 <1.26.12",
+  versions: ">=1.26 <1.27",
   file: "config/almanac/almanac.json5",
   type: "json5",
   hub: false,

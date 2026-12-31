@@ -4,7 +4,7 @@
   format: 1,
   mod: "visualworkbench",
   title: "Visual Workbench",
-  versions: "8.0.1",
+  versions: ">=8.0 <8.1",
   file: "config/visualworkbench-client.toml",
   type: "toml",
   hub: false,

@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "fabric-api",
-  versions: "0.92.13",
+  versions: ">=0.92 <0.93",
   file: "config/fabric/indigo-renderer.properties",
   type: "properties",
   hub: false,

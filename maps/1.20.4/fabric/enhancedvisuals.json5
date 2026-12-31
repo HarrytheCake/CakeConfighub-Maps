@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "enhancedvisuals",
-  versions: "=1.7.1",
+  versions: ">=1.7 <1.8",
   file: "config/enhancedvisuals-client.json",
   type: "json",
   hub: false,

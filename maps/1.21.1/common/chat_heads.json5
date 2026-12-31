@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "chat_heads",
-  versions: "0.15.9",
+  versions: ">=0.15 <0.16",
   file: "config/chat_heads.json5",
   type: "json5",
   hub: false,

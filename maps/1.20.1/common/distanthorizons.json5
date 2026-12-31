@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "distanthorizons",
-  versions: "3.5.0",
+  versions: ">=3.5 <3.6",
   file: "config/DistantHorizons.toml",
   type: "toml",
   hub: false,

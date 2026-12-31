@@ -5,7 +5,7 @@
   format: 1,
   mod: "enderio",
   shareAs: "enderio",
-  versions: "9.0.8-alpha",
+  versions: ">=9.0 <9.1",
   file: "config/enderio/machines-client.toml",
   type: "toml",
   hub: false,

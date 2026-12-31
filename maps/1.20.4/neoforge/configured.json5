@@ -3,7 +3,7 @@
 {
   format: 1,
   mod: "configured",
-  versions: "2.2.3",
+  versions: ">=2.2 <2.3",
   file: "config/configured-client.toml",
   type: "toml",
   hub: false,

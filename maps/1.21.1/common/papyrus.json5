@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "papyrus",
-  versions: ">=1.1.0 <1.1.1",
+  versions: ">=1.1 <1.2",
   file: "config/papyrus-client.toml",
   type: "toml",
   title: "Papyrus Config Library",

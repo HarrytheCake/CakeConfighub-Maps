@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "sounds",
-  versions: "=1.1.5",
+  versions: ">=1.1 <1.2",
   file: "config/sounds/ui.json",
   type: "json",
   hub: false,

@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "cataclysm",
-  versions: "3.31",
+  versions: ">=3.31 <4",
   file: "config/cataclysm-client.toml",
   type: "toml",
   hub: false,

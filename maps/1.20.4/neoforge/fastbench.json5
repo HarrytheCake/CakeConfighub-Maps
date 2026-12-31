@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "fastbench",
-  versions: "9.0.2",
+  versions: ">=9.0 <9.1",
   file: "config/fastbench.cfg",
   type: "ini",
   hub: false,

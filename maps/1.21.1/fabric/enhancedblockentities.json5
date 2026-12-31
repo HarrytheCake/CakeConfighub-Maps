@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "enhancedblockentities",
-  versions: "0.10.2",
+  versions: ">=0.10 <0.11",
   file: "config/enhanced_bes.properties",
   type: "properties",
   hub: false,

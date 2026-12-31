@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "particle_core",
-  versions: "=0.3.2",
+  versions: ">=0.3 <0.4",
   file: "config/particle_core_config.toml",
   type: "toml",
   hub: false,

@@ -3,7 +3,7 @@
 {
   format: 1,
   mod: "ichunutil",
-  versions: "1.0.3",
+  versions: ">=1.0 <1.1",
   file: "config/ichunutil/ichunutil-client.toml",
   type: "toml",
   hub: false,

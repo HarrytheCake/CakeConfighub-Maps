@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "chatanimation",
-  versions: "1.3.6",
+  versions: ">=1.3 <1.4",
   file: "config/chatanimation.json",
   type: "json",
   hub: false,

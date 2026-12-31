@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "cwb",
-  versions: "5.0.1",
+  versions: ">=5.0 <5.1",
   file: "config/cwb.json",
   type: "json",
   hub: false,

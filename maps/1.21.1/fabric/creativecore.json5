@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "creativecore",
-  versions: "2.13.60",
+  versions: ">=2.13 <2.14",
   file: "config/creativecore-client.json",
   type: "json",
   hub: false,

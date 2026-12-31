@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "carryon",
-  versions: "2.2.8",
+  versions: ">=2.2 <2.3",
   file: "config/carryon-client.toml",
   type: "toml",
   hub: false,

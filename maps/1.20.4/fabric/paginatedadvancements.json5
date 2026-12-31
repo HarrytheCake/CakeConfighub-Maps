@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "paginatedadvancements",
-  versions: "2.4.2",
+  versions: ">=2.4 <2.5",
   file: "config/PaginatedAdvancements.json5",
   type: "json5",
   hub: false,

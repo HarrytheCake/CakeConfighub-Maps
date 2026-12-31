@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "betterthirdperson",
-  versions: "1.9.0",
+  versions: ">=1.9 <1.10",
   file: "config/betterthirdperson.json5",
   type: "json5",
   hub: false,

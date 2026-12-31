@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "twilightforest",
-  versions: "4.4.2276",
+  versions: ">=4.4 <4.5",
   file: "config/twilightforest-client.toml",
   type: "toml",
   hub: false,

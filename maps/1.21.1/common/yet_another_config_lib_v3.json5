@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "yet_another_config_lib_v3",
-  versions: "3.8.2",
+  versions: ">=3.8 <3.9",
   file: "config/yacl.json5",
   type: "json5",
   hub: false,

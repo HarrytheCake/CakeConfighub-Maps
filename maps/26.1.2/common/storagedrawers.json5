@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "storagedrawers",
-  versions: ">=26.1.0 <26.1.1",
+  versions: ">=26.1 <26.2",
   file: "config/storagedrawers-client.toml",
   type: "toml",
   hub: false,

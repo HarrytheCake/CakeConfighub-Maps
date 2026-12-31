@@ -4,7 +4,7 @@
   format: 1,
   mod: "visualworkbench",
   title: "Visual Workbench",
-  versions: "26.1.0",
+  versions: ">=26.1 <26.2",
   file: "config/visualworkbench-client.toml",
   type: "toml",
   hub: false,

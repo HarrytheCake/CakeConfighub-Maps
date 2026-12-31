@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "bettergrass",
-  versions: "=1.8.7",
+  versions: ">=1.8 <1.9",
   file: "config/bettergrass.json",
   type: "json",
   hub: false,

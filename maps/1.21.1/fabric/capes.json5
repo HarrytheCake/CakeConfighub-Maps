@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "capes",
-  versions: "1.5.4",
+  versions: ">=1.5 <1.6",
   file: "config/capes.json5",
   type: "json5",
   hub: false,

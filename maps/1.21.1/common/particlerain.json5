@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "particlerain",
-  versions: "4.0.5",
+  versions: ">=4.0 <4.1",
   file: "config/particlerain/config.json",
   type: "json",
   hub: false,

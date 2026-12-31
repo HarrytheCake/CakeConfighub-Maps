@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "cupboard",
-  versions: "4.4",
+  versions: ">=4.4 <5",
   file: "config/cupboard.json",
   type: "json5",
   hub: false,

@@ -5,7 +5,7 @@
   format: 1,
   mod: "securitycraft",
   title: "SecurityCraft",
-  versions: "1.10.1",
+  versions: ">=1.10 <1.11",
   file: "config/securitycraft-client.toml",
   type: "toml",
   hub: false,

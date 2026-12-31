@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "modelfix",
-  versions: "1.14",
+  versions: ">=1.14 <2",
   file: "config/modelfix-client.json",
   type: "json",
   hub: false,

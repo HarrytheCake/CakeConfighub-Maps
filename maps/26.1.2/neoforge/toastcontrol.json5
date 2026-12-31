@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "toastcontrol",
-  versions: "10.0.0",
+  versions: ">=10.0 <10.1",
   file: "config/toastcontrol-client.toml",
   type: "toml",
   hub: false,

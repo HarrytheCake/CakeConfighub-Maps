@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "ae2",
-  versions: "17.13.0-beta",
+  versions: ">=17.13.0-beta <17.14",
   file: "config/ae2/client.json",
   type: "json",
   hub: false,

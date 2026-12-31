@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "cucumber",
-  versions: "9.0.8",
+  versions: ">=9.0 <9.1",
   file: "config/cucumber-client.toml",
   type: "toml",
   hub: false,

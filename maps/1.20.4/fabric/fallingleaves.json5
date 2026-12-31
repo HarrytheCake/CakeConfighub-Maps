@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "fallingleaves",
-  versions: "1.15.6",
+  versions: ">=1.15 <1.16",
   file: "config/fallingleaves.json",
   type: "json",
   hub: false,

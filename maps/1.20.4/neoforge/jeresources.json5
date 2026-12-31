@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "jeresources",
-  versions: ">=1.5.1 <1.5.2",
+  versions: ">=1.5 <1.6",
   file: "config/jeresources.toml",
   type: "toml",
   hub: false,

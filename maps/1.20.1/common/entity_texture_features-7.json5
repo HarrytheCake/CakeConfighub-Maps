@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "entity_texture_features",
-  versions: "7.2.11",
+  versions: ">=7.2 <7.3",
   file: "config/entity_texture_features.json",
   type: "json",
   hub: false,

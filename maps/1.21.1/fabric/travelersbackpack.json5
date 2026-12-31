@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "travelersbackpack",
-  versions: "10.1.41",
+  versions: ">=10.1 <10.2",
   file: "config/travelersbackpack.json5",
   type: "json5",
   hub: false,

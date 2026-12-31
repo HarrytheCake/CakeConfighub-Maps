@@ -3,7 +3,7 @@
 {
   format: 1,
   mod: "bwncr",
-  versions: "3.19.0",
+  versions: ">=3.19 <3.20",
   file: "config/bwncr.toml",
   type: "toml",
   hub: false,

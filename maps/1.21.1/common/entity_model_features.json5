@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "entity_model_features",
-  versions: "3.3.17",
+  versions: ">=3.3 <3.4",
   file: "config/entity_model_features.json",
   type: "json",
   hub: false,

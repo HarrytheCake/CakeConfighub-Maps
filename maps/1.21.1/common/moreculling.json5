@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "moreculling",
-  versions: "=1.0.11",
+  versions: ">=1.0 <1.1",
   file: "config/moreculling.toml",
   type: "toml",
   hub: false,

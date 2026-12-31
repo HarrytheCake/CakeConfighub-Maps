@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "travelersbackpack",
-  versions: "9.4.4",
+  versions: ">=9.4 <9.5",
   file: "config/travelersbackpack-client.toml",
   type: "toml",
   hub: false,

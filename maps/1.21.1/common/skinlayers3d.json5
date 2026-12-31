@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "skinlayers3d",
-  versions: "1.12.0",
+  versions: ">=1.12 <1.13",
   file: "config/skinlayers.json",
   type: "json",
   hub: false,

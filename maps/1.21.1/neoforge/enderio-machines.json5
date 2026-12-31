@@ -5,7 +5,7 @@
   format: 1,
   mod: "enderio",
   shareAs: "enderio",
-  versions: "8.2.15-beta",
+  versions: ">=8.2 <8.3",
   file: "config/enderio/machines-client.toml",
   type: "toml",
   hub: false,

@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "notenoughanimations",
-  versions: "1.12.8",
+  versions: ">=1.12 <1.13",
   file: "config/notenoughanimations.json",
   type: "json",
   hub: false,

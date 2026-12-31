@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "sound_physics_remastered",
-  versions: "1.5.5",
+  versions: ">=1.5 <1.6",
   file: "config/sound_physics_remastered/soundphysics.properties",
   type: "properties",
   hub: false,

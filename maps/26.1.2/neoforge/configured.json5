@@ -3,7 +3,7 @@
 {
   format: 1,
   mod: "configured",
-  versions: "2.7.5",
+  versions: ">=2.7 <2.8",
   file: "config/configured-client.properties",
   type: "properties",
   hub: false,

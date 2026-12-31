@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "enchdesc",
-  versions: "20.1.8",
+  versions: ">=20.1 <20.2",
   file: "config/enchdesc.json",
   type: "json",
   hub: false,

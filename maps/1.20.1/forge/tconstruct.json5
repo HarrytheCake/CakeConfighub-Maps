@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "tconstruct",
-  versions: ">=3.11.2 <3.11.3",
+  versions: ">=3.11 <3.12",
   file: "config/tconstruct-client.toml",
   type: "toml",
   hub: false,

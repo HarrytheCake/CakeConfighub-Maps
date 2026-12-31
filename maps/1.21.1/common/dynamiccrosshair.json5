@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "dynamiccrosshair",
-  versions: "9.11",
+  versions: ">=9.11 <10",
   file: "config/dynamiccrosshair.json5",
   type: "json5",
   hub: false,

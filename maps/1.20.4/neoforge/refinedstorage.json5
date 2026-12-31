@@ -3,7 +3,7 @@
 {
   format: 1,
   mod: "refinedstorage",
-  versions: "1.13.0-beta.4",
+  versions: ">=1.13.0-beta.4 <1.14",
   file: "config/refinedstorage-client.toml",
   type: "toml",
   hub: false,

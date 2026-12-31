@@ -4,7 +4,7 @@
 {
   format: 1,
   mod: "bobby",
-  versions: ">5.0.1 <5.0.2",
+  versions: ">=5.0 <5.1",
   file: "config/bobby.conf",
   type: "properties",
   hub: false,
