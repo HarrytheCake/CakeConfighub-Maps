@@ -1,0 +1,5 @@
+reinforced_block_tint = true
+reinforced_block_tint_color = 10066329
+frame_feed_render_distance = 16
+frame_feed_resolution = 512
+frame_feed_fps_limit = 30

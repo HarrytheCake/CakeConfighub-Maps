@@ -215,44 +215,44 @@
 {"name":"Cosmetic Armor Reworked","mr":null,"cf":56,"modid":"cosmeticarmorreworked","license":"","source":"https://github.com/zlainsama/CosmeticArmorReworked","status":"mapped","targets":["1.20.1/forge","1.20.4/neoforge","1.21.1/neoforge"],"note":""}
 {"name":"Cooking for Blockheads","mr":null,"cf":59,"modid":"cookingforblockheads","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/TwelveIterations/CookingForBlockheads","status":"skipped","targets":[],"note":"gameplay-file"}
 {"name":"ConnectedTexturesMod","mr":null,"cf":60,"modid":"ctm","license":"","source":"https://github.com/Chisel-Team/ConnectedTexturesMod","status":"mapped","targets":["1.20.1/forge","1.20.4/neoforge","1.21.1/neoforge"],"note":""}
-{"name":"CodeChicken Lib 1.8.+","mr":null,"cf":61,"modid":"","license":"","source":"https://github.com/TheCBProject/CodeChickenLib","status":"todo","targets":[],"note":""}
+{"name":"CodeChicken Lib 1.8.+","mr":null,"cf":61,"modid":"codechickenlib","license":"","source":"https://github.com/TheCBProject/CodeChickenLib","status":"skipped","targets":[],"note":"no-preferences"}
 {"name":"Citadel","mr":null,"cf":62,"modid":"citadel","license":"LGPL-3.0-only","source":"https://github.com/Alex-the-666/Citadel","status":"skipped","targets":[],"note":"gameplay-file"}
 {"name":"Toast Control","mr":null,"cf":64,"modid":"toastcontrol","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/Shadows-of-Fire/Toast-Control","status":"mapped","targets":["26.1.2/neoforge"],"note":""}
 {"name":"Tinkers Construct","mr":null,"cf":65,"modid":"tconstruct","license":"MIT","source":"https://github.com/SlimeKnights/TinkersConstruct","status":"mapped","targets":["1.20.1/forge"],"note":""}
 {"name":"Item Filters","mr":null,"cf":67,"modid":"itemfilters","license":"GPL-3.0-only","source":"https://github.com/latvian-dev/Item-Filters","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Fast Leaf Decay","mr":null,"cf":69,"modid":"fastleafdecay","license":"MIT","source":"https://github.com/LukeOnuke/fast-leaf-decay","status":"skipped","targets":[],"note":"no-file"}
-{"name":"McJtyLib","mr":null,"cf":71,"modid":"","license":"","source":"","status":"todo","targets":[],"note":""}
+{"name":"McJtyLib","mr":null,"cf":71,"modid":"mcjtylib","license":"MIT","source":"https://github.com/McJty/McJtyLib","status":"blocked","targets":[],"note":"Unprefixed hexadecimal colour strings unsupported"}
 {"name":"FastWorkbench","mr":null,"cf":72,"modid":"fastbench","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/Shadows-of-Fire/FastWorkbench","status":"mapped","targets":["1.20.1/forge","1.20.4/neoforge","1.21.1/neoforge","26.1.2/neoforge"],"note":""}
-{"name":"CoFH Core","mr":null,"cf":73,"modid":"","license":"","source":"","status":"todo","targets":[],"note":""}
+{"name":"CoFH Core","mr":null,"cf":73,"modid":"cofh_core","license":"LicenseRef-All-Rights-Reserved","source":"","status":"mapped","targets":["1.20.1/forge"],"note":""}
 {"name":"OpenBlocks Elevator","mr":null,"cf":74,"modid":"elevatorid","license":"","source":"https://github.com/VsnGamer/ElevatorMod","status":"skipped","targets":[],"note":"no-file"}
-{"name":"Mekanism","mr":null,"cf":78,"modid":"","license":"","source":"https://github.com/mekanism/mekanism","status":"todo","targets":[],"note":""}
+{"name":"Mekanism","mr":null,"cf":78,"modid":"mekanism","license":"MIT","source":"https://github.com/mekanism/Mekanism","status":"mapped","targets":["1.20.4/neoforge"],"note":""}
 {"name":"Crafting Tweaks","mr":null,"cf":80,"modid":"craftingtweaks","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/TwelveIterations/CraftingTweaks","status":"skipped","targets":[],"note":"gameplay-file"}
 {"name":"Cucumber Library","mr":null,"cf":82,"modid":"cucumber","license":"MIT","source":"https://github.com/BlakeBr0/Cucumber","status":"mapped","targets":["1.20.1/forge","1.21.1/neoforge","26.1.2/neoforge"],"note":""}
 {"name":"Botania","mr":null,"cf":86,"modid":"","license":"","source":"https://github.com/VazkiiMods/Botania","status":"todo","targets":[],"note":""}
-{"name":"Connectivity","mr":null,"cf":87,"modid":"","license":"","source":"https://github.com/someaddons/connectivity","status":"todo","targets":[],"note":""}
+{"name":"Connectivity","mr":null,"cf":87,"modid":"connectivity","license":"","source":"https://github.com/someaddons/connectivity","status":"skipped","targets":[],"note":"no-preferences"}
 {"name":"Aquaculture 2","mr":null,"cf":90,"modid":"aquaculture","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/TeamMetallurgy/Aquaculture","status":"blocked","targets":[],"note":"1.20.4 NeoForge missing IEntityAdditionalSpawnData, failed twice alone"}
 {"name":"MmmMmmMmmMmm (Target Dummy)","mr":null,"cf":91,"modid":"dummmmmmy","license":"CC0-1.0","source":"https://github.com/MehVahdJukaar/DuMmmMmmy","status":"mapped","targets":["1.20.1/fabric","1.20.1/forge","1.21.1/fabric","1.21.1/neoforge","26.1.2/fabric","26.1.2/neoforge"],"note":""}
 {"name":"Caelus API","mr":null,"cf":95,"modid":"caelus","license":"LGPL-3.0-or-later","source":"https://github.com/TheIllusiveC4/Caelus","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Chisel","mr":null,"cf":96,"modid":"","license":"","source":"https://github.com/Chisel-Team/Chisel","status":"skipped","targets":[],"note":"no-target"}
 {"name":"Torchmaster","mr":null,"cf":98,"modid":"torchmaster","license":"MIT","source":"https://github.com/Xalcon/TorchMaster","status":"skipped","targets":[],"note":"gameplay-file"}
 {"name":"AI Improvements: Performance Tuning","mr":null,"cf":100,"modid":"aiimprovements","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/BuiltBrokenModding/AI-Improvements","status":"skipped","targets":[],"note":"gameplay-file"}
-{"name":"Cyclops Core","mr":null,"cf":101,"modid":"","license":"","source":"https://github.com/CyclopsMC/CyclopsCore","status":"todo","targets":[],"note":""}
-{"name":"Thermal Expansion","mr":null,"cf":102,"modid":"","license":"","source":"","status":"todo","targets":[],"note":""}
-{"name":"Refined Storage","mr":null,"cf":103,"modid":"","license":"","source":"https://github.com/refinedmods/refinedstorage2","status":"todo","targets":[],"note":""}
-{"name":"Mekanism Generators","mr":null,"cf":104,"modid":"","license":"","source":"https://github.com/mekanism/mekanism","status":"todo","targets":[],"note":""}
-{"name":"Thermal Foundation","mr":null,"cf":105,"modid":"","license":"","source":"","status":"todo","targets":[],"note":""}
-{"name":"Immersive Engineering","mr":null,"cf":106,"modid":"","license":"","source":"https://github.com/BluSunrize/ImmersiveEngineering","status":"todo","targets":[],"note":""}
-{"name":"Building Gadgets","mr":null,"cf":108,"modid":"","license":"","source":"https://github.com/Direwolf20-MC/BuildingGadgets2","status":"todo","targets":[],"note":""}
+{"name":"Cyclops Core","mr":null,"cf":101,"modid":"cyclopscore","license":"MIT","source":"https://github.com/CyclopsMC/CyclopsCore/","status":"skipped","targets":[],"note":"gameplay-file"}
+{"name":"Thermal Expansion","mr":null,"cf":102,"modid":"thermal_expansion","license":"LicenseRef-All-Rights-Reserved","source":"","status":"skipped","targets":[],"note":"no-preferences"}
+{"name":"Refined Storage","mr":null,"cf":103,"modid":"refinedstorage","license":"MIT","source":"https://github.com/refinedmods/refinedstorage2","status":"mapped","targets":["1.20.1/forge","1.20.4/neoforge","1.21.1/fabric","26.1.2/fabric"],"note":""}
+{"name":"Mekanism Generators","mr":null,"cf":104,"modid":"mekanismgenerators","license":"MIT","source":"https://github.com/mekanism/Mekanism","status":"skipped","targets":[],"note":"gameplay-file"}
+{"name":"Thermal Foundation","mr":null,"cf":105,"modid":"thermal_foundation","license":"LicenseRef-All-Rights-Reserved","source":"","status":"mapped","targets":["1.20.1/forge"],"note":"Thermal Series client settings use the loaded thermal mod ID."}
+{"name":"Immersive Engineering","mr":null,"cf":106,"modid":"immersiveengineering","license":"","source":"https://github.com/BluSunrize/ImmersiveEngineering","status":"mapped","targets":["1.20.1/forge","1.20.4/neoforge","1.21.1/neoforge"],"note":""}
+{"name":"Building Gadgets","mr":null,"cf":108,"modid":"buildinggadgets2","license":"","source":"https://github.com/Direwolf20-MC/BuildingGadgets2","status":"skipped","targets":[],"note":"gameplay-file"}
 {"name":"Macaw's Bridges","mr":null,"cf":110,"modid":"mcwbridges","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/sketchmacaw/Bridges","status":"skipped","targets":[],"note":"no-file"}
-{"name":"Industrial Foregoing","mr":null,"cf":111,"modid":"","license":"","source":"https://github.com/Buuz135/Industrial-Foregoing","status":"todo","targets":[],"note":""}
+{"name":"Industrial Foregoing","mr":null,"cf":111,"modid":"industrialforegoing","license":"MIT","source":"https://github.com/Buuz135/Industrial-Foregoing","status":"mapped","targets":["1.21.1/neoforge","26.1.2/neoforge"],"note":""}
 {"name":"FastFurnace","mr":null,"cf":112,"modid":"fastfurnace","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/Shadows-of-Fire/FastFurnace","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Framework","mr":null,"cf":113,"modid":"framework","license":"","source":"https://github.com/MrCrayfish/Framework","status":"blocked","targets":[],"note":"1.20.4 requires Java 21, failed twice alone on Java 17 on both loaders"}
 {"name":"Artifacts","mr":null,"cf":114,"modid":"","license":"","source":"https://github.com/ochotonida/artifacts","status":"todo","targets":[],"note":""}
 {"name":"Mystical Agriculture","mr":null,"cf":115,"modid":"mysticalagriculture","license":"MIT","source":"https://github.com/BlakeBr0/MysticalAgriculture","status":"mapped","targets":["1.20.1/forge"],"note":""}
-{"name":"Ender Storage 1.8.+","mr":null,"cf":117,"modid":"","license":"","source":"https://github.com/TheCBProject/EnderStorage","status":"todo","targets":[],"note":""}
+{"name":"Ender Storage 1.8.+","mr":null,"cf":117,"modid":"enderstorage","license":"","source":"https://github.com/TheCBProject/EnderStorage","status":"mapped","targets":["1.20.1/forge","1.20.4/neoforge","1.21.1/neoforge","26.1.2/neoforge"],"note":""}
 {"name":"Dark Utilities","mr":null,"cf":119,"modid":"","license":"","source":"https://github.com/Darkhax-Minecraft/Dark-Utilities","status":"todo","targets":[],"note":""}
 {"name":"Chisels & Bits - For Forge","mr":null,"cf":120,"modid":"","license":"","source":"https://github.com/ChiselsAndBits/Chisels-and-Bits","status":"todo","targets":[],"note":""}
-{"name":"In Control!","mr":null,"cf":121,"modid":"","license":"","source":"https://github.com/McJty/InControl","status":"todo","targets":[],"note":""}
+{"name":"In Control!","mr":null,"cf":121,"modid":"incontrol","license":"MIT","source":"https://github.com/McJtyMods/InControl","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Corpse","mr":null,"cf":123,"modid":"corpse","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/henkelmax/corpse","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Apotheosis","mr":null,"cf":124,"modid":"","license":"","source":"https://github.com/Shadows-of-Fire/Apotheosis","status":"todo","targets":[],"note":""}
 {"name":"FTB XMod Compat","mr":null,"cf":126,"modid":"ftbxmodcompat","license":"","source":"https://github.com/FTBTeam/FTB-XMod-Compat","status":"skipped","targets":[],"note":"gameplay-file"}
@@ -262,56 +262,56 @@
 {"name":"Configured","mr":null,"cf":131,"modid":"configured","license":"","source":"https://github.com/MrCrayfish/Configured","status":"mapped","targets":["1.20.4/neoforge","1.21.1/neoforge","26.1.2/neoforge"],"note":""}
 {"name":"Inventory Tweaks [1.12 only] ","mr":null,"cf":132,"modid":"","license":"","source":"https://github.com/Inventory-Tweaks/inventory-tweaks","status":"skipped","targets":[],"note":"no-target"}
 {"name":"TrashSlot","mr":null,"cf":133,"modid":"trashslot","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/TwelveIterations/TrashSlot","status":"skipped","targets":[],"note":"gameplay-file"}
-{"name":"Ender IO","mr":null,"cf":135,"modid":"","license":"","source":"https://github.com/Team-EnderIO/EnderIO","status":"todo","targets":[],"note":""}
+{"name":"Ender IO","mr":null,"cf":135,"modid":"enderio","license":"","source":"https://github.com/Team-EnderIO/EnderIO","status":"mapped","targets":["1.20.1/forge","1.21.1/neoforge","26.1.2/neoforge"],"note":""}
 {"name":"Bad Wither No Cookie - Reloaded","mr":null,"cf":137,"modid":"bwncr","license":"","source":"https://gitlab.com/kreezxil/BadWitherNoCookie/","status":"mapped","targets":["1.20.1/fabric","1.20.4/fabric","1.21.1/fabric"],"note":""}
-{"name":"XNet","mr":null,"cf":138,"modid":"","license":"","source":"","status":"todo","targets":[],"note":""}
+{"name":"XNet","mr":null,"cf":138,"modid":"xnet","license":"MIT","source":"https://github.com/McJtyMods/XNet","status":"mapped","targets":["1.20.1/forge","1.21.1/neoforge","26.1.2/common"],"note":""}
 {"name":"iChunUtil","mr":null,"cf":139,"modid":"ichunutil","license":"LGPL-3.0-only","source":"https://github.com/iChun/iChunUtil","status":"mapped","targets":["1.20.1/common","1.20.4/common","1.21.1/common"],"note":""}
-{"name":"Flux Networks","mr":null,"cf":142,"modid":"","license":"","source":"https://github.com/SonarSonic/Flux-Networks","status":"todo","targets":[],"note":""}
+{"name":"Flux Networks","mr":null,"cf":142,"modid":"fluxnetworks","license":"","source":"https://github.com/SonarSonic/Flux-Networks","status":"mapped","targets":["1.20.1/forge","1.21.1/neoforge"],"note":""}
 {"name":"Shadowfacts' Forgelin","mr":null,"cf":143,"modid":"","license":"","source":"https://github.com/shadowfacts/Forgelin","status":"skipped","targets":[],"note":"no-target"}
 {"name":"Macaw's Doors","mr":null,"cf":144,"modid":"mcwdoors","license":"MIT","source":"https://github.com/sketchmacaw/MacawsDoors","status":"skipped","targets":[],"note":"no-file"}
-{"name":"Server Performance - Smooth Chunk Save","mr":null,"cf":145,"modid":"","license":"","source":"https://github.com/someaddons/smoothchunksave","status":"todo","targets":[],"note":""}
+{"name":"Server Performance - Smooth Chunk Save","mr":null,"cf":145,"modid":"smoothchunk","license":"","source":"https://github.com/someaddons/smoothchunksave","status":"skipped","targets":[],"note":"gameplay-file"}
 {"name":"Better Compatibility Checker","mr":null,"cf":146,"modid":"bcc","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/nanite/BetterCompatibilityChecker","status":"skipped","targets":[],"note":"no-preferences"}
 {"name":"KleeSlabs","mr":null,"cf":148,"modid":"kleeslabs","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/TwelveIterations/KleeSlabs","status":"skipped","targets":[],"note":"gameplay-file"}
-{"name":"Mekanism Tools","mr":null,"cf":149,"modid":"","license":"","source":"https://github.com/mekanism/mekanism","status":"todo","targets":[],"note":""}
+{"name":"Mekanism Tools","mr":null,"cf":149,"modid":"mekanismtools","license":"MIT","source":"https://github.com/mekanism/Mekanism","status":"mapped","targets":["1.20.1/forge","1.20.4/neoforge","1.21.1/neoforge"],"note":""}
 {"name":"MrCrayfish's Furniture Mod (Legacy)","mr":null,"cf":150,"modid":"cfm","license":"","source":"https://github.com/MrCrayfish/MrCrayfishFurnitureMod","status":"skipped","targets":[],"note":"no-preferences"}
 {"name":"Neat","mr":null,"cf":151,"modid":"neat","license":"CC-BY-NC-SA-3.0","source":"https://github.com/VazkiiMods/Neat/","status":"mapped","targets":["1.20.1/fabric","1.20.1/forge","1.21.1/fabric","1.21.1/neoforge","26.1.2/fabric","26.1.2/neoforge"],"note":""}
 {"name":"FTB Ultimine (NeoForge)","mr":null,"cf":154,"modid":"ftbultimine","license":"","source":"https://github.com/FTBTeam/FTB-Ultimine","status":"mapped","targets":["26.1.2/neoforge"],"note":""}
 {"name":"Macaw's Windows","mr":null,"cf":155,"modid":"mcwwindows","license":"LicenseRef-All-Rights-Reserved","source":"","status":"skipped","targets":[],"note":"no-file"}
-{"name":"Thermal Dynamics","mr":null,"cf":156,"modid":"","license":"","source":"","status":"todo","targets":[],"note":""}
+{"name":"Thermal Dynamics","mr":null,"cf":156,"modid":"thermal_dynamics","license":"LicenseRef-All-Rights-Reserved","source":"","status":"skipped","targets":[],"note":"no-preferences"}
 {"name":"Elytra Slot","mr":null,"cf":157,"modid":"","license":"","source":"https://github.com/illusivesoulworks/elytraslot","status":"todo","targets":[],"note":""}
 {"name":"Structure Gel API","mr":null,"cf":158,"modid":"structure_gel","license":"LicenseRef-All-Rights-Reserved","source":"https://gitlab.com/modding-legacy/structure-gel-api","status":"mapped","targets":["1.20.1/forge","1.20.4/neoforge","26.1.2/neoforge"],"note":""}
 {"name":"Resource Loader","mr":null,"cf":159,"modid":"","license":"","source":"https://github.com/lumien231/Resource-Loader","status":"skipped","targets":[],"note":"no-target"}
-{"name":"Common Capabilities","mr":null,"cf":160,"modid":"","license":"","source":"https://github.com/CyclopsMC/CommonCapabilities","status":"todo","targets":[],"note":""}
+{"name":"Common Capabilities","mr":null,"cf":160,"modid":"commoncapabilities","license":"MIT","source":"https://github.com/CyclopsMC/CommonCapabilities/","status":"skipped","targets":[],"note":"gameplay-file"}
 {"name":"Farming for Blockheads","mr":null,"cf":162,"modid":"farmingforblockheads","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/TwelveIterations/FarmingForBlockheads","status":"skipped","targets":[],"note":"gameplay-file"}
 {"name":"Serene Seasons","mr":null,"cf":163,"modid":"sereneseasons","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/Glitchfiend/SereneSeasons","status":"skipped","targets":[],"note":"gameplay-file"}
 {"name":"Morpheus","mr":null,"cf":164,"modid":"","license":"","source":"","status":"skipped","targets":[],"note":"no-target"}
 {"name":"Blueprint","mr":null,"cf":165,"modid":"blueprint","license":"LicenseRef-Abnormals-License","source":"https://github.com/team-abnormals/blueprint","status":"mapped","targets":["1.20.1/forge","1.21.1/neoforge"],"note":""}
 {"name":"Mystical Agradditions","mr":null,"cf":166,"modid":"mysticalagradditions","license":"MIT","source":"https://github.com/BlakeBr0/MysticalAgradditions","status":"skipped","targets":[],"note":"gameplay-file"}
-{"name":"Integrated Dynamics","mr":null,"cf":167,"modid":"","license":"","source":"https://github.com/CyclopsMC/IntegratedDynamics","status":"todo","targets":[],"note":""}
-{"name":"BdLib","mr":null,"cf":169,"modid":"","license":"","source":"https://github.com/bdew/bdlib","status":"todo","targets":[],"note":""}
+{"name":"Integrated Dynamics","mr":null,"cf":167,"modid":"integrateddynamics","license":"MIT","source":"https://github.com/CyclopsMC/IntegratedDynamics/","status":"skipped","targets":[],"note":"gameplay-file"}
+{"name":"BdLib","mr":null,"cf":169,"modid":"bdlib","license":"MIT","source":"https://github.com/bdew-minecraft/bdlib","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Ars Nouveau","mr":null,"cf":171,"modid":"","license":"","source":"https://github.com/baileyholl/Ars-Nouveau","status":"todo","targets":[],"note":""}
 {"name":"Baubles","mr":null,"cf":172,"modid":"","license":"","source":"https://github.com/Azanor/Baubles","status":"skipped","targets":[],"note":"no-target"}
 {"name":"Mowzie's Mobs","mr":null,"cf":173,"modid":"mowziesmobs","license":"LicenseRef-Mowzies-Mobs-License","source":"https://github.com/BobMowzie/MowziesMobs","status":"mapped","targets":["1.20.1/forge"],"note":""}
-{"name":"Titanium","mr":null,"cf":174,"modid":"","license":"","source":"https://github.com/InnovativeOnlineIndustries/Titanium","status":"todo","targets":[],"note":""}
+{"name":"Titanium","mr":null,"cf":174,"modid":"titanium","license":"MIT","source":"https://github.com/InnovativeOnlineIndustries/Titanium","status":"skipped","targets":[],"note":"no-preferences"}
 {"name":"When Dungeons Arise - Forge!","mr":null,"cf":175,"modid":"dungeons_arise","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/Aureljz/WhenDungeonsArise-Forge-main","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Macaw's Fences and Walls","mr":null,"cf":176,"modid":"mcwfences","license":"MIT","source":"https://github.com/sketchmacaw/Fences","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Fusion (Connected Textures)","mr":null,"cf":177,"modid":"fusion","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/SuperMartijn642/Fusion","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Create Crafts & Additions","mr":null,"cf":178,"modid":"","license":"","source":"https://github.com/mrh0/createaddition","status":"todo","targets":[],"note":""}
 {"name":"Just Enough Professions (JEP)","mr":null,"cf":179,"modid":"","license":"","source":"https://github.com/Mrbysco/JustEnoughProfessions","status":"todo","targets":[],"note":""}
-{"name":"Trash Cans","mr":null,"cf":180,"modid":"","license":"","source":"https://github.com/SuperMartijn642/TrashCans","status":"todo","targets":[],"note":""}
-{"name":"Security Craft","mr":null,"cf":182,"modid":"","license":"","source":"https://github.com/Geforce132/SecurityCraft","status":"todo","targets":[],"note":""}
+{"name":"Trash Cans","mr":null,"cf":180,"modid":"trashcans","license":"","source":"https://github.com/SuperMartijn642/TrashCans","status":"skipped","targets":[],"note":"gameplay-file"}
+{"name":"Security Craft","mr":null,"cf":182,"modid":"securitycraft","license":"","source":"https://github.com/Geforce132/SecurityCraft","status":"mapped","targets":["1.20.1/forge","1.20.4/neoforge","1.21.1/neoforge","26.1.2/neoforge"],"note":""}
 {"name":"ReAuth","mr":null,"cf":183,"modid":"","license":"","source":"https://github.com/TechnicianLP/ReAuth","status":"skipped","targets":[],"note":"no-target"}
 {"name":"Blood Magic ","mr":null,"cf":184,"modid":"","license":"","source":"https://github.com/WayofTime/BloodMagic","status":"todo","targets":[],"note":""}
 {"name":"ModTweaker","mr":null,"cf":185,"modid":"","license":"","source":"https://github.com/jaredlll08/ModTweaker","status":"skipped","targets":[],"note":"no-target"}
-{"name":"Draconic Evolution","mr":null,"cf":186,"modid":"","license":"","source":"https://github.com/brandon3055/Draconic-Evolution","status":"todo","targets":[],"note":""}
+{"name":"Draconic Evolution","mr":null,"cf":186,"modid":"draconicevolution","license":"","source":"https://github.com/brandon3055/Draconic-Evolution","status":"skipped","targets":[],"note":"format"}
 {"name":"Ice and Fire: Dragons","mr":null,"cf":187,"modid":"iceandfire","license":"LGPL-3.0-only","source":"https://github.com/AlexModGuy/Ice_and_Fire","status":"mapped","targets":["1.20.1/forge"],"note":""}
-{"name":"fix GPU memory leak","mr":null,"cf":188,"modid":"","license":"","source":"https://github.com/someaddons/gpumemleakfix","status":"todo","targets":[],"note":""}
+{"name":"fix GPU memory leak","mr":null,"cf":188,"modid":"gpumemleakfix","license":"","source":"https://github.com/someaddons/gpumemleakfix","status":"skipped","targets":[],"note":"no-file"}
 {"name":"FTB Essentials (Forge & Fabric)","mr":null,"cf":189,"modid":"ftbessentials","license":"","source":"https://github.com/FTBTeam/FTB-Essentials","status":"skipped","targets":[],"note":"gameplay-file"}
 {"name":"Foam​Fix","mr":null,"cf":190,"modid":"","license":"","source":"https://github.com/asiekierka/FoamFix","status":"skipped","targets":[],"note":"no-target"}
 {"name":"Extra Utilities","mr":null,"cf":191,"modid":"","license":"","source":"","status":"skipped","targets":[],"note":"no-target"}
-{"name":"Reborn Core","mr":null,"cf":193,"modid":"","license":"","source":"https://github.com/TechReborn/RebornCore","status":"todo","targets":[],"note":""}
-{"name":"Integrated Tunnels","mr":null,"cf":194,"modid":"","license":"","source":"https://github.com/CyclopsMC/IntegratedTunnels","status":"todo","targets":[],"note":""}
-{"name":"Silent Lib (silentlib)","mr":null,"cf":197,"modid":"","license":"","source":"https://github.com/SilentChaos512/SilentLib","status":"todo","targets":[],"note":""}
+{"name":"Reborn Core","mr":null,"cf":193,"modid":"reborncore","license":"","source":"https://github.com/TechReborn/RebornCore","status":"skipped","targets":[],"note":"no-preferences"}
+{"name":"Integrated Tunnels","mr":null,"cf":194,"modid":"integratedtunnels","license":"","source":"https://github.com/CyclopsMC/IntegratedTunnels","status":"skipped","targets":[],"note":"gameplay-file"}
+{"name":"Silent Lib (silentlib)","mr":null,"cf":197,"modid":"silentlib","license":"","source":"https://github.com/SilentChaos512/SilentLib","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Alex's Mobs","mr":null,"cf":198,"modid":"alexsmobs","license":"GPL-3.0-only","source":"https://github.com/AlexModGuy/AlexsMobs","status":"skipped","targets":[],"note":"gameplay-file"}
-{"name":"Structure Essentials","mr":null,"cf":199,"modid":"","license":"","source":"https://github.com/someaddons/structureessentials","status":"todo","targets":[],"note":""}
+{"name":"Structure Essentials","mr":null,"cf":199,"modid":"structureessentials","license":"","source":"https://github.com/someaddons/structureessentials","status":"skipped","targets":[],"note":"no-preferences"}
 {"name":"Macaw's Trapdoors","mr":null,"cf":200,"modid":"mcwtrpdoors","license":"MIT","source":"https://github.com/sketchmacaw/Trapdoors","status":"skipped","targets":[],"note":"no-file"}

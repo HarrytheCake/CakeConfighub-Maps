@@ -1,0 +1,12 @@
+[grid]
+	maxRowsStretch = 2147483647
+	detailedTooltip = true
+	largeFont = false
+	preventSortingWhileShiftIsDown = true
+	rememberSearchQuery = false
+
+[crafterManager]
+	maxRowsStretch = 2147483647
+
+[cover]
+	showAllCoversInJEI = false

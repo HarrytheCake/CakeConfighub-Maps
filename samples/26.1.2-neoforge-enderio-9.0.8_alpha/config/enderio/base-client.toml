@@ -1,0 +1,5 @@
+[behavior]
+travelKeyHoldDelayTicks = 8
+[visual]
+machineParticles = true
+anchorsUseIconAsBlock = true

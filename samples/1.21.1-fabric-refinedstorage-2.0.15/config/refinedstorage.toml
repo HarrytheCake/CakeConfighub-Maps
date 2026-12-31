@@ -1,0 +1,9 @@
+smoothScrolling = true
+autocraftingNotification = true
+searchBoxAutoSelected = false
+
+[grid]
+largeFont = false
+preventSortingWhileShiftIsDown = true
+detailedTooltip = true
+rememberSearchQuery = false
