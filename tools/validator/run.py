@@ -77,7 +77,8 @@ def main():
         shutil.rmtree(classes)
     classes.mkdir(parents=True)
     jar = slf4j(build, a.slf4j)
-    sources = [str(p) for d in (core_src, repo / "tools/validator/src") for p in d.rglob("*.java")]
+    release = core / "core/src/release/java"  # CakeConfighub 0.3.0+: the switches of a build for players
+    sources = [str(p) for d in (core_src, release, repo / "tools/validator/src") for p in d.rglob("*.java")]
     argfile = build / "sources.txt"
     argfile.write_text("\n".join('"' + s.replace("\\", "/") + '"' for s in sources), encoding="utf-8")
     r = subprocess.run([tool("javac"), "--release", "17", "-encoding", "UTF-8", "-nowarn", "-cp", str(jar),
