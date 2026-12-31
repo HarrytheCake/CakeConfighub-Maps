@@ -26,6 +26,11 @@
 
   // Plain switches or numbers whose key happens to contain one of the words above (id, why).
   allowedKeys: [
+    { id: "chloride:world.shading.onlyPaths", why: "a bool: limit the shading change to path blocks; holds no path" },
+    { id: "chloride:world.shading.vanillaPaths", why: "a bool: light path blocks the vanilla way; holds no path" },
+    { id: "sspb:only_affect_path_blocks", why: "a bool: limit the shading change to path blocks; holds no path" },
+    { id: "sspb:vanilla_path_block_lighting", why: "a bool: light path blocks the vanilla way; holds no path" },
+    { id: "sodium-extra:render_settings.player_name_tag", why: "a bool: render player name tags; holds no name" },
     { id: "industrialforegoing:ClientConfig.DONATION_LINK_ENABLED", why: "Boolean controlling donation button visibility. Contains no link." },
     { id: "bettergrass:general.resourcePackCompatibilityMode", why: "Boolean compatibility switch with no pack name." },
     { id: "bettergrass:general.blocks.dirtPaths", why: "Boolean controlling dirt path block rendering." },

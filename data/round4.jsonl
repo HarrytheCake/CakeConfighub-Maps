@@ -1,5 +1,5 @@
 {"name":"Fabric API","mr":1,"cf":30,"modid":"fabric-api","license":"Apache-2.0","source":"https://github.com/FabricMC/fabric-api","status":"mapped","targets":["1.20.1/fabric","1.20.4/fabric","1.21.1/fabric"],"note":""}
-{"name":"Sodium","mr":2,"cf":92,"modid":"sodium","license":"LicenseRef-Polyform-Shield-1.0.0","source":"https://github.com/CaffeineMC/sodium","status":"blocked","targets":[],"note":"26.1.2 NeoForge Sodium crashed twice alone"}
+{"name":"Sodium","mr":2,"cf":92,"modid":"sodium","license":"LicenseRef-Polyform-Shield-1.0.0","source":"https://github.com/CaffeineMC/sodium","status":"covered","targets":["1.20.1/common","1.20.4/common","1.21.1/common","26.1.2/common"],"note":""}
 {"name":"Iris Shaders","mr":3,"cf":116,"modid":"iris","license":"LGPL-3.0-only","source":"https://github.com/IrisShaders/Iris","status":"covered","targets":["1.21.1/common","1.20.1/common","26.1.2/common","1.20.4/common"],"note":""}
 {"name":"Entity Culling","mr":4,"cf":31,"modid":"entityculling","license":"LicenseRef-tr7zw-Protective-License","source":"https://github.com/tr7zw/EntityCulling","status":"mapped","targets":["1.20.1/common","1.20.4/common","1.21.1/common","26.1.2/common"],"note":""}
 {"name":"Cloth Config API","mr":5,"cf":7,"modid":"cloth_config","license":"LGPL-3.0-only","source":"https://github.com/shedaniel/ClothConfig/","status":"skipped","targets":[],"note":"no-file"}
@@ -11,14 +11,14 @@
 {"name":"Fabric Language Kotlin","mr":11,"cf":null,"modid":"fabric-language-kotlin","license":"Apache-2.0","source":"https://github.com/FabricMC/fabric-language-kotlin/","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Xaero's Minimap","mr":12,"cf":21,"modid":"xaerominimap","license":"LicenseRef-All-Rights-Reserved","source":"","status":"mapped","targets":["1.20.4/common","26.1.2/common"],"note":""}
 {"name":"[ETF] Entity Texture Features","mr":13,"cf":94,"modid":"entity_texture_features","license":"LGPL-3.0-only","source":"https://github.com/Traben-0/Entity_Texture_Features","status":"mapped","targets":["1.21.1/common","1.20.1/common","26.1.2/common","1.20.4/common"],"note":""}
-{"name":"VeinMiner","mr":14,"cf":null,"modid":"veinminer","license":"AGPL-3.0-only","source":"https://github.com/MiraculixxT/Veinminer","status":"blocked","targets":[],"note":"1.20.1 Fabric requires Java 21, failed twice alone on Java 17"}
+{"name":"VeinMiner","mr":14,"cf":null,"modid":"veinminer","license":"AGPL-3.0-only","source":"https://github.com/MiraculixxT/Veinminer","status":"skipped","targets":[],"note":"gameplay-file"}
 {"name":"Architectury API","mr":15,"cf":10,"modid":"architectury","license":"LGPL-3.0-only","source":"https://github.com/architectury/architectury","status":"skipped","targets":[],"note":"no-file"}
-{"name":"Sodium Extra","mr":16,"cf":null,"modid":"sodium-extra","license":"LGPL-3.0-only","source":"https://github.com/FlashyReese/sodium-extra-fabric","status":"blocked","targets":[],"note":"Required Sodium crashes on 26.1.2 NeoForge"}
+{"name":"Sodium Extra","mr":16,"cf":null,"modid":"sodium-extra","license":"LGPL-3.0-only","source":"https://github.com/FlashyReese/sodium-extra-fabric","status":"mapped","targets":["1.21.1/common","26.1.2/common"],"note":""}
 {"name":"[EMF] Entity Model Features","mr":17,"cf":109,"modid":"entity_model_features","license":"LGPL-3.0-only","source":"https://github.com/Traben-0/Entity_Model_Features","status":"mapped","targets":["1.21.1/common","1.20.1/common","26.1.2/common","1.20.4/common"],"note":""}
 {"name":"Xaero's World Map","mr":18,"cf":40,"modid":"xaeroworldmap","license":"LicenseRef-All-Rights-Reserved","source":"","status":"mapped","targets":["1.20.4/common","26.1.2/common"],"note":""}
 {"name":"AppleSkin","mr":19,"cf":5,"modid":"appleskin","license":"Unlicense","source":"https://github.com/squeek502/AppleSkin","status":"mapped","targets":["1.21.1/fabric","26.1.2/fabric"],"note":"1.20.4 NeoForge TOML conflicts with bundled common JSON5 map"}
 {"name":"Not Enough Animations","mr":20,"cf":83,"modid":"notenoughanimations","license":"LicenseRef-tr7zw-Protective-License","source":"https://github.com/tr7zw/NotEnoughAnimations","status":"mapped","targets":["1.21.1/common","1.20.1/common","26.1.2/common","1.20.4/common"],"note":""}
-{"name":"Reese's Sodium Options","mr":21,"cf":null,"modid":"reeses-sodium-options","license":"MIT","source":"https://github.com/FlashyReese/reeses-sodium-options","status":"blocked","targets":[],"note":"Required Sodium crashes on 26.1.2 NeoForge"}
+{"name":"Reese's Sodium Options","mr":21,"cf":null,"modid":"reeses-sodium-options","license":"MIT","source":"https://github.com/FlashyReese/reeses-sodium-options","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Just Enough Items (JEI)","mr":22,"cf":1,"modid":"jei","license":"MIT","source":"https://github.com/mezz/JustEnoughItems","status":"covered","targets":["1.20.1","1.21.1","26.1.2"],"note":""}
 {"name":"3D Skin Layers","mr":23,"cf":152,"modid":"skinlayers3d","license":"LicenseRef-tr7zw-Protective-License","source":"https://github.com/tr7zw/3d-skin-layers","status":"mapped","targets":["1.21.1/common","1.20.1/common","26.1.2/common","1.20.4/common"],"note":""}
 {"name":"VeinMiner Hotkey","mr":24,"cf":null,"modid":"veinminer_client","license":"LGPL-3.0-only","source":"https://github.com/MiraculixxT/Veinminer","status":"mapped","targets":["1.21.1/common","26.1.2/common"],"note":""}
@@ -47,11 +47,11 @@
 {"name":"Melody","mr":47,"cf":99,"modid":"melody","license":"MIT","source":"https://github.com/Keksuccino/Melody","status":"skipped","targets":[],"note":"no-file"}
 {"name":"oωo (owo-lib)","mr":48,"cf":null,"modid":"owo","license":"MIT","source":"https://github.com/glisco03/owo-lib","status":"skipped","targets":[],"note":"no-file"}
 {"name":"BadOptimizations","mr":49,"cf":null,"modid":"badoptimizations","license":"ISC","source":"https://github.com/imthosea/BadOptimizations/","status":"skipped","targets":[],"note":"no-preferences"}
-{"name":"Essential Mod","mr":50,"cf":170,"modid":"","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/EssentialGG/Essential","status":"todo","targets":[],"note":""}
+{"name":"Essential Mod","mr":50,"cf":170,"modid":"essential","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/EssentialGG/Essential","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Bookshelf","mr":51,"cf":4,"modid":"bookshelf","license":"LGPL-2.1-only","source":"https://github.com/Darkhax-Minecraft/Bookshelf","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Fzzy Config","mr":52,"cf":null,"modid":"fzzy_config","license":"LicenseRef-TDL-M","source":"https://github.com/fzzyhmstrs/fconfig","status":"skipped","targets":[],"note":"format"}
 {"name":"Krypton","mr":53,"cf":null,"modid":"krypton","license":"LGPL-3.0-only","source":"https://github.com/astei/krypton","status":"skipped","targets":[],"note":"no-file"}
-{"name":"Indium","mr":54,"cf":null,"modid":"","license":"Apache-2.0","source":"https://github.com/comp500/Indium","status":"todo","targets":[],"note":""}
+{"name":"Indium","mr":54,"cf":null,"modid":"indium","license":"Apache-2.0","source":"https://github.com/comp500/Indium","status":"mapped","targets":["1.20.1/fabric","1.20.4/fabric","1.21.1/fabric"],"note":""}
 {"name":"Language Reload","mr":55,"cf":null,"modid":"languagereload","license":"MIT","source":"https://github.com/Jerozgen/LanguageReload","status":"mapped","targets":["1.20.1/fabric","1.20.4/fabric","1.21.1/fabric","26.1.2/fabric"],"note":""}
 {"name":"TerraBlender","mr":56,"cf":97,"modid":"terrablender","license":"LGPL-3.0-only","source":"https://github.com/Glitchfiend/TerraBlender/","status":"skipped","targets":[],"note":"no-preferences"}
 {"name":"Clumps","mr":57,"cf":8,"modid":"clumps","license":"MIT","source":"https://github.com/jaredlll08/Clumps","status":"skipped","targets":[],"note":"no-file"}
@@ -76,7 +76,7 @@
 {"name":"Patchouli","mr":76,"cf":15,"modid":"patchouli","license":"CC-BY-NC-SA-3.0","source":"https://github.com/VazkiiMods/Patchouli/","status":"mapped","targets":["1.20.4/fabric","1.20.4/neoforge","1.21.1/fabric"],"note":""}
 {"name":"YUNG's API","mr":77,"cf":70,"modid":"yungsapi","license":"LGPL-3.0-only","source":"https://github.com/YUNG-GANG/YUNGs-Mods","status":"skipped","targets":[],"note":"no-file"}
 {"name":"libIPN","mr":78,"cf":null,"modid":"libipn","license":"AGPL-3.0-or-later","source":"https://github.com/blackd/libIPN","status":"skipped","targets":[],"note":"no-file"}
-{"name":"Cobblemon","mr":79,"cf":null,"modid":"","license":"MPL-2.0","source":"https://gitlab.com/cable-mc/cobblemon","status":"todo","targets":[],"note":""}
+{"name":"Cobblemon","mr":79,"cf":null,"modid":"cobblemon","license":"MPL-2.0","source":"https://gitlab.com/cable-mc/cobblemon","status":"skipped","targets":[],"note":"gameplay-file"}
 {"name":"BetterF3","mr":80,"cf":null,"modid":"betterf3","license":"MIT","source":"https://github.com/TreyRuffy/BetterF3","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Papyrus Config Library","mr":81,"cf":66,"modid":"papyrus","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/SuperMartijn642/PapyrusConfigLibrary","status":"mapped","targets":["1.21.1/common","26.1.2/common"],"note":""}
 {"name":"Curios API","mr":82,"cf":13,"modid":"curios","license":"LGPL-3.0-or-later","source":"https://github.com/TheIllusiveC4/Curios","status":"mapped","targets":["1.20.4/neoforge"],"note":""}
@@ -91,7 +91,7 @@
 {"name":"Cubes Without Borders","mr":91,"cf":null,"modid":"cwb","license":"MIT","source":"https://github.com/Kira-NT/cubes-without-borders","status":"mapped","targets":["1.20.1/common","1.20.4/fabric","1.21.1/common","26.1.2/common"],"note":""}
 {"name":"Visuality","mr":92,"cf":null,"modid":"visuality","license":"MIT","source":"https://github.com/PinkGoosik/visuality","status":"mapped","targets":["1.20.4/fabric","1.21.1/fabric","26.1.2/fabric"],"note":""}
 {"name":"More Chat History","mr":93,"cf":null,"modid":"morechathistory","license":"CC0-1.0","source":"https://github.com/JackFredMods/MoreChatHistory","status":"skipped","targets":[],"note":"no-file"}
-{"name":"Euphoria Patches","mr":94,"cf":null,"modid":"","license":"MPL-2.0","source":"https://github.com/EuphoriaPatches/EuphoriaPatcher","status":"todo","targets":[],"note":""}
+{"name":"Euphoria Patches","mr":94,"cf":null,"modid":"euphoria_patcher","license":"MPL-2.0","source":"https://github.com/EuphoriaPatches/EuphoriaPatcher","status":"mapped","targets":["1.20.1/common","26.1.2/common"],"note":""}
 {"name":"Supplementaries","mr":95,"cf":36,"modid":"supplementaries","license":"LicenseRef-Supplementaries-Team-License","source":"https://github.com/MehVahdJukaar/Supplementaries","status":"mapped","targets":["1.20.1/fabric","1.20.1/forge","1.21.1/fabric","1.21.1/neoforge","26.1.2/fabric","26.1.2/neoforge"],"note":""}
 {"name":"Remove Reloading Screen","mr":96,"cf":null,"modid":"rrls","license":"OSL-3.0","source":"https://github.com/dima-dencep/rrls","status":"mapped","targets":["1.21.1/common","26.1.2/neoforge"],"note":""}
 {"name":"Litematica","mr":97,"cf":null,"modid":"litematica","license":"LGPL-3.0-only","source":"https://github.com/sakura-ryoko/litematica","status":"skipped","targets":[],"note":"no-file"}
@@ -113,7 +113,7 @@
 {"name":"Fast IP Ping","mr":113,"cf":null,"modid":"fastipping","license":"LGPL-3.0-only","source":"https://github.com/Fallen-Breath/fast-ip-ping","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Polymorph","mr":114,"cf":46,"modid":"polymorph","license":"LGPL-3.0-or-later","source":"https://github.com/illusivesoulworks/polymorph","status":"skipped","targets":[],"note":"no-preferences"}
 {"name":"Lithostitched","mr":115,"cf":null,"modid":"lithostitched","license":"MIT","source":"https://github.com/Apollounknowndev/lithostitched/","status":"skipped","targets":[],"note":"no-preferences"}
-{"name":"Sodium Shadowy Path Blocks (SSPB)","mr":116,"cf":null,"modid":"","license":"LGPL-3.0-only","source":"https://github.com/Rynnavinx/sodium-shadowy-path-blocks","status":"todo","targets":[],"note":""}
+{"name":"Sodium Shadowy Path Blocks (SSPB)","mr":116,"cf":null,"modid":"sspb","license":"LGPL-3.0-only","source":"https://github.com/Rynnavinx/sodium-shadowy-path-blocks","status":"mapped","targets":["1.20.1/fabric","1.20.4/fabric","1.21.1/common","26.1.2/common"],"note":""}
 {"name":"Quark","mr":117,"cf":22,"modid":"quark","license":"CC-BY-NC-SA-3.0","source":"https://github.com/VazkiiMods/Quark","status":"skipped","targets":[],"note":"gameplay-file"}
 {"name":"Farmer's Delight","mr":118,"cf":29,"modid":"farmersdelight","license":"MIT","source":"https://github.com/vectorwing/FarmersDelight","status":"mapped","targets":["1.20.1/forge","1.21.1/neoforge"],"note":""}
 {"name":"NetherPortalFix","mr":119,"cf":93,"modid":"netherportalfix","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/TwelveIterations/NetherPortalFix","status":"skipped","targets":[],"note":"no-file"}
@@ -125,7 +125,7 @@
 {"name":"Enhanced Block Entities","mr":125,"cf":null,"modid":"enhancedblockentities","license":"LGPL-3.0-only","source":"https://github.com/FoundationGames/EnhancedBlockEntities","status":"mapped","targets":["1.21.1/fabric"],"note":""}
 {"name":"FastQuit","mr":126,"cf":null,"modid":"fastquit","license":"MIT","source":"https://github.com/contariaa/FastQuit","status":"mapped","targets":["1.21.1/fabric","26.1.2/fabric"],"note":""}
 {"name":"Trinkets","mr":127,"cf":null,"modid":"trinkets","license":"MIT","source":"https://github.com/emilyalexandra/trinkets","status":"skipped","targets":[],"note":"no-file"}
-{"name":"CustomSkinLoader","mr":128,"cf":null,"modid":"","license":"GPL-3.0-only","source":"https://github.com/xfl03/MCCustomSkinLoader","status":"todo","targets":[],"note":""}
+{"name":"CustomSkinLoader","mr":128,"cf":null,"modid":"customskinloader","license":"GPL-3.0-only","source":"https://github.com/xfl03/MCCustomSkinLoader","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Terralith","mr":129,"cf":null,"modid":"terralith","license":"LicenseRef-Stardust-Labs-License","source":"https://github.com/Stardust-Labs-MC/Terralith","status":"skipped","targets":[],"note":"gameplay-file"}
 {"name":"Athena","mr":130,"cf":161,"modid":"athena","license":"MIT","source":"https://github.com/terrarium-earth/Athena","status":"skipped","targets":[],"note":"no-file"}
 {"name":"spark","mr":131,"cf":51,"modid":"spark","license":"GPL-3.0-only","source":"https://github.com/lucko/spark","status":"skipped","targets":[],"note":"no-file"}
@@ -134,7 +134,7 @@
 {"name":"Comforts","mr":134,"cf":27,"modid":"comforts","license":"LGPL-3.0-or-later","source":"https://github.com/illusivesoulworks/comforts","status":"skipped","targets":[],"note":"gameplay-file"}
 {"name":"Your Options Shall Be Respected (YOSBR)","mr":135,"cf":null,"modid":"yosbr","license":"LGPL-3.0-only","source":"https://github.com/shedaniel/your-options-shall-be-respected","status":"skipped","targets":[],"note":"no-preferences"}
 {"name":"Lootr","mr":136,"cf":81,"modid":"lootr","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/noobanidus/lootr","status":"mapped","targets":["1.20.1/fabric","1.20.1/forge","1.20.4/fabric","1.20.4/neoforge","1.21.1/fabric","1.21.1/neoforge"],"note":""}
-{"name":"Physics Mod","mr":137,"cf":null,"modid":"","license":"LicenseRef-All-Rights-Reserved","source":"","status":"todo","targets":[],"note":""}
+{"name":"Physics Mod","mr":137,"cf":null,"modid":"physicsmod","license":"LicenseRef-All-Rights-Reserved","source":"","status":"mapped","targets":["1.20.1/common","1.20.4/fabric","1.21.1/common","26.1.2/common"],"note":""}
 {"name":"Open Parties and Claims","mr":138,"cf":null,"modid":"openpartiesandclaims","license":"LGPL-3.0-only","source":"https://github.com/thexaero/open-parties-and-claims","status":"skipped","targets":[],"note":"no-file"}
 {"name":"YUNG's Better Nether Fortresses","mr":139,"cf":null,"modid":"betterfortresses","license":"LGPL-3.0-only","source":"https://github.com/YUNG-GANG/YUNGs-Mods","status":"skipped","targets":[],"note":"gameplay-file"}
 {"name":"Chipped","mr":140,"cf":141,"modid":"chipped","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/terrarium-earth/Chipped","status":"skipped","targets":[],"note":"no-file"}
@@ -148,8 +148,8 @@
 {"name":"Almanac","mr":148,"cf":null,"modid":"almanac","license":"LGPL-3.0-only","source":"","status":"mapped","targets":["1.20.1/common","1.21.1/common","26.1.2/common"],"note":""}
 {"name":"KubeJS","mr":149,"cf":84,"modid":"kubejs","license":"LGPL-3.0-only","source":"https://github.com/KubeJS-Mods/KubeJS","status":"skipped","targets":[],"note":"no-file"}
 {"name":"YUNG's Better Ocean Monuments","mr":150,"cf":null,"modid":"betteroceanmonuments","license":"LGPL-3.0-only","source":"https://github.com/YUNG-GANG/YUNGs-Mods","status":"skipped","targets":[],"note":"gameplay-file"}
-{"name":"Crash Assistant","mr":151,"cf":null,"modid":"","license":"LicenseRef-LicenseRef-KostromDan-MML-1.1.3","source":"https://github.com/KostromDan/Crash-Assistant","status":"todo","targets":[],"note":""}
-{"name":"Modern UI","mr":152,"cf":null,"modid":"","license":"LGPL-3.0-or-later","source":"https://github.com/BloCamLimb/ModernUI-MC","status":"todo","targets":[],"note":""}
+{"name":"Crash Assistant","mr":151,"cf":null,"modid":"crash_assistant","license":"LicenseRef-LicenseRef-KostromDan-MML-1.1.3","source":"https://github.com/KostromDan/Crash-Assistant","status":"mapped","targets":["1.20.1/common","1.20.4/common","1.21.1/common","26.1.2/common"],"note":""}
+{"name":"Modern UI","mr":152,"cf":null,"modid":"modernui","license":"LGPL-3.0-or-later","source":"https://github.com/BloCamLimb/ModernUI-MC","status":"mapped","targets":["1.20.1/fabric","1.20.1/forge","1.20.4/common","1.20.4/fabric","1.20.4/neoforge","1.21.1/common","1.21.1/fabric","1.21.1/neoforge","26.1.2/common"],"note":""}
 {"name":"Better Third Person","mr":153,"cf":null,"modid":"betterthirdperson","license":"LicenseRef-All-Rights-Reserved","source":"","status":"mapped","targets":["1.20.1/fabric","1.20.4/fabric","1.21.1/fabric"],"note":""}
 {"name":"MRU","mr":154,"cf":null,"modid":"mru","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/IMB11-Mods/JavaEditionMods/tree/main/mru","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Dynamic Crosshair","mr":155,"cf":null,"modid":"dynamiccrosshair","license":"LGPL-3.0-only","source":"https://github.com/Crendgrim/DynamicCrosshair","status":"mapped","targets":["1.20.1/common","1.20.4/common","1.21.1/common","26.1.2/common"],"note":""}
@@ -157,7 +157,7 @@
 {"name":"Dungeons and Taverns","mr":157,"cf":null,"modid":"mr_dungeons_andtaverns","license":"LicenseRef-All-Rights-Reserved","source":"","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Bobby","mr":158,"cf":null,"modid":"bobby","license":"LGPL-3.0-only","source":"https://github.com/Johni0702/bobby","status":"mapped","targets":["1.20.1/fabric","1.20.4/fabric","1.21.1/fabric","26.1.2/fabric"],"note":""}
 {"name":"Sophisticated Backpacks","mr":159,"cf":24,"modid":"sophisticatedbackpacks","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/P3pp3rF1y/SophisticatedBackpacks","status":"skipped","targets":[],"note":"gameplay-file"}
-{"name":"Sodium Options API","mr":160,"cf":null,"modid":"","license":"LGPL-3.0-only","source":"https://github.com/txnimc/SodiumOptionsAPI","status":"todo","targets":[],"note":""}
+{"name":"Sodium Options API","mr":160,"cf":null,"modid":"sodium_options_api","license":"LGPL-3.0-only","source":"https://github.com/txnimc/SodiumOptionsAPI","status":"skipped","targets":[],"note":"no-file"}
 {"name":"YUNG's Better Mineshafts","mr":161,"cf":89,"modid":"bettermineshafts","license":"LGPL-3.0-only","source":"https://github.com/YUNG-GANG/YUNGs-Mods","status":"skipped","targets":[],"note":"gameplay-file"}
 {"name":"Animatica","mr":162,"cf":null,"modid":"animatica","license":"LGPL-3.0-only","source":"https://github.com/FoundationGames/Animatica","status":"blocked","targets":[],"note":"needs settings screen"}
 {"name":"Tom's Simple Storage Mod","mr":163,"cf":null,"modid":"toms_storage","license":"MIT","source":"https://github.com/tom5454/Toms-Storage","status":"skipped","targets":[],"note":"gameplay-file"}
@@ -166,7 +166,7 @@
 {"name":"Chunky","mr":166,"cf":null,"modid":"chunky","license":"GPL-3.0-only","source":"https://github.com/pop4959/Chunky","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Better Statistics Screen","mr":167,"cf":null,"modid":"betterstats","license":"LicenseRef-Better-Statistics-Screen-License","source":"https://thecsdev.com/fwd/betterstats-sources/","status":"skipped","targets":[],"note":"no-file"}
 {"name":"YUNG's Better End Island","mr":168,"cf":null,"modid":"betterendisland","license":"LGPL-3.0-only","source":"https://github.com/YUNG-GANG/YUNGs-Mods","status":"skipped","targets":[],"note":"gameplay-file"}
-{"name":"Sodium Dynamic Lights","mr":169,"cf":null,"modid":"","license":"MIT","source":"https://github.com/txnimc/SodiumDynamicLights","status":"todo","targets":[],"note":""}
+{"name":"Sodium Dynamic Lights","mr":169,"cf":null,"modid":"sodiumdynamiclights","license":"MIT","source":"https://github.com/txnimc/SodiumDynamicLights","status":"mapped","targets":["1.20.1/common","1.20.1/forge","1.21.1/common","26.1.2/common"],"note":""}
 {"name":"Amendments","mr":170,"cf":192,"modid":"amendments","license":"LicenseRef-Supplementaries-Team-License-1.1","source":"","status":"mapped","targets":["1.20.1/fabric","1.20.1/forge","1.21.1/fabric","1.21.1/neoforge","26.1.2/fabric","26.1.2/neoforge"],"note":""}
 {"name":"Yeetus Experimentus","mr":171,"cf":null,"modid":"yeetusexperimentus","license":"LicenseRef-All-Rights-Reserved","source":"","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Ixeris","mr":172,"cf":null,"modid":"ixeris","license":"LGPL-3.0-only","source":"https://github.com/decce6/Ixeris","status":"mapped","targets":["1.20.1/common","1.20.4/fabric","1.21.1/common","26.1.2/common"],"note":""}
@@ -180,12 +180,12 @@
 {"name":"Fabrishot","mr":180,"cf":null,"modid":"fabrishot","license":"MIT","source":"https://github.com/ramidzkh/fabrishot","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Cristel Lib","mr":181,"cf":195,"modid":"cristellib","license":"CC-BY-NC-ND-4.0","source":"https://github.com/Cristelknight999/Cristel-Lib","status":"mapped","targets":["1.21.1/common","26.1.2/common"],"note":""}
 {"name":"Wavey Capes","mr":182,"cf":null,"modid":"waveycapes","license":"LicenseRef-tr7zw-Protective-License","source":"https://github.com/tr7zw/WaveyCapes","status":"mapped","targets":["1.20.1/common","1.20.4/common","1.21.1/common","26.1.2/common"],"note":""}
-{"name":"(Sodium) Chloride","mr":183,"cf":null,"modid":"","license":"LicenseRef-Defensive-Public-Source-Non-Commercial-License-v1.0.1","source":"https://github.com/SrRapero720/chloride","status":"todo","targets":[],"note":""}
+{"name":"(Sodium) Chloride","mr":183,"cf":null,"modid":"chloride","license":"LicenseRef-Defensive-Public-Source-Non-Commercial-License-v1.0.1","source":"https://github.com/SrRapero720/chloride","status":"mapped","targets":["1.20.1/forge","1.21.1/common","26.1.2/common"],"note":""}
 {"name":"Default Options","mr":184,"cf":79,"modid":"defaultoptions","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/TwelveIterations/DefaultOptions","status":"skipped","targets":[],"note":"no-preferences"}
 {"name":"YUNG's Better Strongholds","mr":185,"cf":181,"modid":"betterstrongholds","license":"LGPL-3.0-only","source":"https://github.com/YUNG-GANG/YUNGs-Mods","status":"skipped","targets":[],"note":"gameplay-file"}
 {"name":"BetterGrassify","mr":186,"cf":null,"modid":"bettergrass","license":"Apache-2.0","source":"https://github.com/UltimatChamp/BetterGrassify","status":"mapped","targets":["1.20.1/common","1.20.4/fabric","1.21.1/fabric","1.21.1/neoforge","26.1.2/fabric"],"note":""}
 {"name":"Cut Through","mr":187,"cf":null,"modid":"cutthrough","license":"MPL-2.0","source":"https://github.com/Fuzss/cutthrough","status":"skipped","targets":[],"note":"no-preferences"}
-{"name":"ReplayMod","mr":188,"cf":null,"modid":"","license":"GPL-3.0-or-later","source":"https://github.com/ReplayMod/ReplayMod","status":"todo","targets":[],"note":""}
+{"name":"ReplayMod","mr":188,"cf":null,"modid":"replaymod","license":"GPL-3.0-or-later","source":"https://github.com/ReplayMod/ReplayMod","status":"mapped","targets":["1.20.1/fabric","1.20.4/fabric","1.21.1/fabric","26.1.2/fabric"],"note":""}
 {"name":"L_Ender's Cataclysm","mr":189,"cf":153,"modid":"cataclysm","license":"CC-BY-NC-ND-4.0","source":"https://github.com/lender544/new1.20.1/tree/master","status":"mapped","targets":["1.20.1/forge"],"note":""}
 {"name":"Paginated Advancements & Custom Frames","mr":190,"cf":null,"modid":"paginatedadvancements","license":"MIT","source":"https://github.com/DaFuqs/PaginatedAdvancements","status":"mapped","targets":["1.20.1/fabric","1.20.4/fabric","1.21.1/fabric","26.1.2/fabric"],"note":""}
 {"name":"Very Many Players (Fabric)","mr":191,"cf":null,"modid":"vmp","license":"MIT","source":"https://github.com/RelativityMC/VMP-fabric","status":"skipped","targets":[],"note":"no-preferences"}
@@ -193,10 +193,10 @@
 {"name":"Prism","mr":193,"cf":null,"modid":"prism","license":"CC-BY-NC-ND-4.0","source":"https://github.com/AHilyard/Prism/","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Main Menu Credits","mr":194,"cf":null,"modid":"isxander-main-menu-credits","license":"LGPL-3.0-only","source":"https://github.com/isXander/main-menu-credits","status":"skipped","targets":[],"note":"no-preferences"}
 {"name":"YUNG's Better Witch Huts","mr":195,"cf":null,"modid":"betterwitchhuts","license":"LGPL-3.0-only","source":"https://github.com/YUNG-GANG/YUNGs-Mods","status":"skipped","targets":[],"note":"gameplay-file"}
-{"name":"VeinMiner Enchantment","mr":196,"cf":null,"modid":"","license":"LGPL-3.0-only","source":"https://github.com/MiraculixxT/Veinminer","status":"todo","targets":[],"note":""}
+{"name":"VeinMiner Enchantment","mr":196,"cf":null,"modid":"veinminer-enchantment","license":"LGPL-3.0-only","source":"https://github.com/MiraculixxT/Veinminer","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Advancement Plaques","mr":197,"cf":null,"modid":"advancementplaques","license":"CC-BY-NC-ND-4.0","source":"https://github.com/AHilyard/AdvancementPlaques/","status":"mapped","targets":["1.21.1/common","26.1.2/common"],"note":""}
 {"name":"TCDCommons API","mr":198,"cf":null,"modid":"tcdcommons","license":"LicenseRef-TCDCommons-API-License","source":"https://thecsdev.com/fwd/tcdcommons-sources/","status":"skipped","targets":[],"note":"no-file"}
-{"name":"I18nUpdateMod","mr":199,"cf":null,"modid":"","license":"AGPL-3.0-only","source":"https://github.com/xfl03/I18nUpdateMod3","status":"todo","targets":[],"note":""}
+{"name":"I18nUpdateMod","mr":199,"cf":null,"modid":"i18nupdatemod","license":"AGPL-3.0-only","source":"https://github.com/xfl03/I18nUpdateMod3","status":"skipped","targets":[],"note":"no-preferences"}
 {"name":"Tectonic","mr":200,"cf":null,"modid":"tectonic","license":"MIT","source":"https://github.com/Apollounknowndev/tectonic","status":"skipped","targets":[],"note":"gameplay-file"}
 {"name":"JourneyMap","mr":null,"cf":9,"modid":"journeymap","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/TeamJM/journeymap","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Placebo","mr":null,"cf":11,"modid":"placebo","license":"MIT","source":"https://github.com/Shadows-of-Fire/Placebo","status":"skipped","targets":[],"note":"gameplay-file"}
@@ -228,7 +228,7 @@
 {"name":"Mekanism","mr":null,"cf":78,"modid":"mekanism","license":"MIT","source":"https://github.com/mekanism/Mekanism","status":"mapped","targets":["1.20.4/neoforge"],"note":""}
 {"name":"Crafting Tweaks","mr":null,"cf":80,"modid":"craftingtweaks","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/TwelveIterations/CraftingTweaks","status":"skipped","targets":[],"note":"gameplay-file"}
 {"name":"Cucumber Library","mr":null,"cf":82,"modid":"cucumber","license":"MIT","source":"https://github.com/BlakeBr0/Cucumber","status":"mapped","targets":["1.20.1/forge","1.21.1/neoforge","26.1.2/neoforge"],"note":""}
-{"name":"Botania","mr":null,"cf":86,"modid":"","license":"","source":"https://github.com/VazkiiMods/Botania","status":"todo","targets":[],"note":""}
+{"name":"Botania","mr":null,"cf":86,"modid":"botania","license":"","source":"https://github.com/VazkiiMods/Botania","status":"mapped","targets":["1.20.1/fabric","1.20.1/forge"],"note":""}
 {"name":"Connectivity","mr":null,"cf":87,"modid":"connectivity","license":"","source":"https://github.com/someaddons/connectivity","status":"skipped","targets":[],"note":"no-preferences"}
 {"name":"Aquaculture 2","mr":null,"cf":90,"modid":"aquaculture","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/TeamMetallurgy/Aquaculture","status":"blocked","targets":[],"note":"1.20.4 NeoForge missing IEntityAdditionalSpawnData, failed twice alone"}
 {"name":"MmmMmmMmmMmm (Target Dummy)","mr":null,"cf":91,"modid":"dummmmmmy","license":"CC0-1.0","source":"https://github.com/MehVahdJukaar/DuMmmMmmy","status":"mapped","targets":["1.20.1/fabric","1.20.1/forge","1.21.1/fabric","1.21.1/neoforge","26.1.2/fabric","26.1.2/neoforge"],"note":""}
@@ -246,15 +246,15 @@
 {"name":"Macaw's Bridges","mr":null,"cf":110,"modid":"mcwbridges","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/sketchmacaw/Bridges","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Industrial Foregoing","mr":null,"cf":111,"modid":"industrialforegoing","license":"MIT","source":"https://github.com/Buuz135/Industrial-Foregoing","status":"mapped","targets":["1.21.1/neoforge","26.1.2/neoforge"],"note":""}
 {"name":"FastFurnace","mr":null,"cf":112,"modid":"fastfurnace","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/Shadows-of-Fire/FastFurnace","status":"skipped","targets":[],"note":"no-file"}
-{"name":"Framework","mr":null,"cf":113,"modid":"framework","license":"","source":"https://github.com/MrCrayfish/Framework","status":"blocked","targets":[],"note":"1.20.4 requires Java 21, failed twice alone on Java 17 on both loaders"}
-{"name":"Artifacts","mr":null,"cf":114,"modid":"","license":"","source":"https://github.com/ochotonida/artifacts","status":"todo","targets":[],"note":""}
+{"name":"Framework","mr":null,"cf":113,"modid":"framework","license":"","source":"https://github.com/MrCrayfish/Framework","status":"skipped","targets":[],"note":"no-file"}
+{"name":"Artifacts","mr":null,"cf":114,"modid":"artifacts","license":"","source":"https://github.com/ochotonida/artifacts","status":"mapped","targets":["1.20.1/fabric","1.20.1/forge","1.20.4/fabric","1.20.4/neoforge","1.21.1/common","26.1.2/common"],"note":""}
 {"name":"Mystical Agriculture","mr":null,"cf":115,"modid":"mysticalagriculture","license":"MIT","source":"https://github.com/BlakeBr0/MysticalAgriculture","status":"mapped","targets":["1.20.1/forge"],"note":""}
 {"name":"Ender Storage 1.8.+","mr":null,"cf":117,"modid":"enderstorage","license":"","source":"https://github.com/TheCBProject/EnderStorage","status":"mapped","targets":["1.20.1/forge","1.20.4/neoforge","1.21.1/neoforge","26.1.2/neoforge"],"note":""}
-{"name":"Dark Utilities","mr":null,"cf":119,"modid":"","license":"","source":"https://github.com/Darkhax-Minecraft/Dark-Utilities","status":"todo","targets":[],"note":""}
-{"name":"Chisels & Bits - For Forge","mr":null,"cf":120,"modid":"","license":"","source":"https://github.com/ChiselsAndBits/Chisels-and-Bits","status":"todo","targets":[],"note":""}
+{"name":"Dark Utilities","mr":null,"cf":119,"modid":"darkutils","license":"","source":"https://github.com/Darkhax-Minecraft/Dark-Utilities","status":"skipped","targets":[],"note":"no-file"}
+{"name":"Chisels & Bits - For Forge","mr":null,"cf":120,"modid":"chiselsandbits","license":"","source":"https://github.com/ChiselsAndBits/Chisels-and-Bits","status":"mapped","targets":["1.20.1/forge","1.21.1/neoforge","26.1.2/neoforge"],"note":""}
 {"name":"In Control!","mr":null,"cf":121,"modid":"incontrol","license":"MIT","source":"https://github.com/McJtyMods/InControl","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Corpse","mr":null,"cf":123,"modid":"corpse","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/henkelmax/corpse","status":"skipped","targets":[],"note":"no-file"}
-{"name":"Apotheosis","mr":null,"cf":124,"modid":"","license":"","source":"https://github.com/Shadows-of-Fire/Apotheosis","status":"todo","targets":[],"note":""}
+{"name":"Apotheosis","mr":null,"cf":124,"modid":"apotheosis","license":"","source":"https://github.com/Shadows-of-Fire/Apotheosis","status":"blocked","targets":[],"note":"Nested Forge-style CFG sections are not supported"}
 {"name":"FTB XMod Compat","mr":null,"cf":126,"modid":"ftbxmodcompat","license":"","source":"https://github.com/FTBTeam/FTB-XMod-Compat","status":"skipped","targets":[],"note":"gameplay-file"}
 {"name":"FTB Chunks (NeoForge)","mr":null,"cf":128,"modid":"ftbchunks","license":"","source":"https://github.com/FTBTeam/FTB-Chunks","status":"mapped","targets":["26.1.2/neoforge"],"note":""}
 {"name":"Custom Main Menu","mr":null,"cf":129,"modid":"","license":"","source":"","status":"skipped","targets":[],"note":"no-target"}
@@ -278,7 +278,7 @@
 {"name":"FTB Ultimine (NeoForge)","mr":null,"cf":154,"modid":"ftbultimine","license":"","source":"https://github.com/FTBTeam/FTB-Ultimine","status":"mapped","targets":["26.1.2/neoforge"],"note":""}
 {"name":"Macaw's Windows","mr":null,"cf":155,"modid":"mcwwindows","license":"LicenseRef-All-Rights-Reserved","source":"","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Thermal Dynamics","mr":null,"cf":156,"modid":"thermal_dynamics","license":"LicenseRef-All-Rights-Reserved","source":"","status":"skipped","targets":[],"note":"no-preferences"}
-{"name":"Elytra Slot","mr":null,"cf":157,"modid":"","license":"","source":"https://github.com/illusivesoulworks/elytraslot","status":"todo","targets":[],"note":""}
+{"name":"Elytra Slot","mr":null,"cf":157,"modid":"elytraslot","license":"","source":"https://github.com/illusivesoulworks/elytraslot","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Structure Gel API","mr":null,"cf":158,"modid":"structure_gel","license":"LicenseRef-All-Rights-Reserved","source":"https://gitlab.com/modding-legacy/structure-gel-api","status":"mapped","targets":["1.20.1/forge","1.20.4/neoforge","26.1.2/neoforge"],"note":""}
 {"name":"Resource Loader","mr":null,"cf":159,"modid":"","license":"","source":"https://github.com/lumien231/Resource-Loader","status":"skipped","targets":[],"note":"no-target"}
 {"name":"Common Capabilities","mr":null,"cf":160,"modid":"commoncapabilities","license":"MIT","source":"https://github.com/CyclopsMC/CommonCapabilities/","status":"skipped","targets":[],"note":"gameplay-file"}
@@ -289,19 +289,19 @@
 {"name":"Mystical Agradditions","mr":null,"cf":166,"modid":"mysticalagradditions","license":"MIT","source":"https://github.com/BlakeBr0/MysticalAgradditions","status":"skipped","targets":[],"note":"gameplay-file"}
 {"name":"Integrated Dynamics","mr":null,"cf":167,"modid":"integrateddynamics","license":"MIT","source":"https://github.com/CyclopsMC/IntegratedDynamics/","status":"skipped","targets":[],"note":"gameplay-file"}
 {"name":"BdLib","mr":null,"cf":169,"modid":"bdlib","license":"MIT","source":"https://github.com/bdew-minecraft/bdlib","status":"skipped","targets":[],"note":"no-file"}
-{"name":"Ars Nouveau","mr":null,"cf":171,"modid":"","license":"","source":"https://github.com/baileyholl/Ars-Nouveau","status":"todo","targets":[],"note":""}
+{"name":"Ars Nouveau","mr":null,"cf":171,"modid":"ars_nouveau","license":"","source":"https://github.com/baileyholl/Ars-Nouveau","status":"mapped","targets":["1.20.1/forge","1.21.1/neoforge"],"note":""}
 {"name":"Baubles","mr":null,"cf":172,"modid":"","license":"","source":"https://github.com/Azanor/Baubles","status":"skipped","targets":[],"note":"no-target"}
 {"name":"Mowzie's Mobs","mr":null,"cf":173,"modid":"mowziesmobs","license":"LicenseRef-Mowzies-Mobs-License","source":"https://github.com/BobMowzie/MowziesMobs","status":"mapped","targets":["1.20.1/forge"],"note":""}
 {"name":"Titanium","mr":null,"cf":174,"modid":"titanium","license":"MIT","source":"https://github.com/InnovativeOnlineIndustries/Titanium","status":"skipped","targets":[],"note":"no-preferences"}
 {"name":"When Dungeons Arise - Forge!","mr":null,"cf":175,"modid":"dungeons_arise","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/Aureljz/WhenDungeonsArise-Forge-main","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Macaw's Fences and Walls","mr":null,"cf":176,"modid":"mcwfences","license":"MIT","source":"https://github.com/sketchmacaw/Fences","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Fusion (Connected Textures)","mr":null,"cf":177,"modid":"fusion","license":"LicenseRef-All-Rights-Reserved","source":"https://github.com/SuperMartijn642/Fusion","status":"skipped","targets":[],"note":"no-file"}
-{"name":"Create Crafts & Additions","mr":null,"cf":178,"modid":"","license":"","source":"https://github.com/mrh0/createaddition","status":"todo","targets":[],"note":""}
-{"name":"Just Enough Professions (JEP)","mr":null,"cf":179,"modid":"","license":"","source":"https://github.com/Mrbysco/JustEnoughProfessions","status":"todo","targets":[],"note":""}
+{"name":"Create Crafts & Additions","mr":null,"cf":178,"modid":"createaddition","license":"","source":"https://github.com/mrh0/createaddition","status":"skipped","targets":[],"note":"gameplay-file"}
+{"name":"Just Enough Professions (JEP)","mr":null,"cf":179,"modid":"justenoughprofessions","license":"","source":"https://github.com/Mrbysco/JustEnoughProfessions","status":"skipped","targets":[],"note":"no-file"}
 {"name":"Trash Cans","mr":null,"cf":180,"modid":"trashcans","license":"","source":"https://github.com/SuperMartijn642/TrashCans","status":"skipped","targets":[],"note":"gameplay-file"}
 {"name":"Security Craft","mr":null,"cf":182,"modid":"securitycraft","license":"","source":"https://github.com/Geforce132/SecurityCraft","status":"mapped","targets":["1.20.1/forge","1.20.4/neoforge","1.21.1/neoforge","26.1.2/neoforge"],"note":""}
 {"name":"ReAuth","mr":null,"cf":183,"modid":"","license":"","source":"https://github.com/TechnicianLP/ReAuth","status":"skipped","targets":[],"note":"no-target"}
-{"name":"Blood Magic ","mr":null,"cf":184,"modid":"","license":"","source":"https://github.com/WayofTime/BloodMagic","status":"todo","targets":[],"note":""}
+{"name":"Blood Magic ","mr":null,"cf":184,"modid":"bloodmagic","license":"","source":"https://github.com/WayofTime/BloodMagic","status":"mapped","targets":["1.20.1/forge"],"note":""}
 {"name":"ModTweaker","mr":null,"cf":185,"modid":"","license":"","source":"https://github.com/jaredlll08/ModTweaker","status":"skipped","targets":[],"note":"no-target"}
 {"name":"Draconic Evolution","mr":null,"cf":186,"modid":"draconicevolution","license":"","source":"https://github.com/brandon3055/Draconic-Evolution","status":"skipped","targets":[],"note":"format"}
 {"name":"Ice and Fire: Dragons","mr":null,"cf":187,"modid":"iceandfire","license":"LGPL-3.0-only","source":"https://github.com/AlexModGuy/Ice_and_Fire","status":"mapped","targets":["1.20.1/forge"],"note":""}

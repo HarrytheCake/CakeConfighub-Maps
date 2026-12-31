@@ -1,0 +1,16 @@
+[text]
+allowShadow = true
+fixedResolution = false
+baseFontSize = 8.0
+baselineShift = 7.0
+shadowOffset = 0.5
+outlineOffset = 0.5
+textDirection = "FIRST_STRONG"
+defaultFontBehavior = "ONLY_EXCLUDE"
+lineBreakStyle = "AUTO"
+lineBreakWordStyle = "AUTO"
+tweakExperienceText = true
+antiAliasing = true
+allowSDFTextIn2D = true
+computeDeviceFontSize = true
+useTextShadersInWorld = true

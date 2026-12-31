@@ -1,0 +1,47 @@
+[screen]
+animationDuration = 200
+blurEffect = true
+additionalBlurEffect = false
+overrideVanillaBlur = true
+blurRadius = 7
+inventoryPause = false
+framerateInactive = 30
+masterVolumeInactive = 0.5
+masterVolumeMinimized = 0.25
+framerateMinimized = 0
+
+[tooltip]
+enable = true
+roundedShape = true
+centerTitle = true
+titleBreak = true
+exactPositioning = true
+borderCycleTime = 1000
+borderWidth = 1.3333333333333333
+cornerRadius = 4.0
+shadowRadius = 10.0
+shadowOpacity = 0.25
+adaptiveColors = true
+arrowScrollFactor = 60
+lineWrapping = true
+
+[general]
+ding = true
+dingVolume = 0.25
+windowMode = "NORMAL"
+useNewGuiScale = true
+removeTelemetry = false
+emojiShortcodes = true
+
+[view]
+forceRtl = false
+fontScale = 1.0
+scrollbarSize = 4
+scrollFriction = 0.014999999664723873
+verticalScrollFactor = 64.0
+horizontalScrollFactor = 64.0
+hoverTooltipShowTimeout = 500
+hoverTooltipHideTimeout = 30000
+
+[font]
+useColorEmoji = true

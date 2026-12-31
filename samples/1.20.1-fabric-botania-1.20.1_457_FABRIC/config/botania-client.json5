@@ -1,0 +1,25 @@
+{
+  "rendering": {
+    "shaders": true,
+    "boundBlockWireframe": true,
+    "accessories": true,
+    "manaBarHeight": 29,
+    "staticFloaters": false
+  },
+  "fancySkybox": {
+    "enabled": true,
+    "normalWorlds": false
+  },
+  "lexicon": {
+    "rotatingItems": true,
+    "render_3d": true
+  },
+  "particles": {
+    "powerSystem": false,
+    "staticWandBeam": false,
+    "elvenPortal": true
+  },
+  "seasonalFeatures": true,
+  "references": true,
+  "splashes": true
+}
