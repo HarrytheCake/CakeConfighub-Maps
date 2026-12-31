@@ -1,8 +1,9 @@
 // Sodium Extra 0.9 (config/sodium-extra-options.json), the same settings as CakeConfighub's own 1.21.11 map.
+// NeoForge ids can't have a hyphen: there the mod is sodium_extra.
 // Samples: samples/1.21.1-fabric-sodium-extra-0.9.7
 {
   format: 1,
-  mod: "sodium-extra",
+  mod: ["sodium-extra", "sodium_extra"],
   versions: ">=0.9 <0.10",
   file: "config/sodium-extra-options.json",
   type: "json",
