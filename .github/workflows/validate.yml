@@ -10,8 +10,8 @@ permissions:
   contents: read
 
 env:
-  # Full commit id of HarrytheCake/CakeConfighub to validate against (its core + bundled maps). Empty = not yet.
-  CAKECONFIGHUB_REF: ""
+  # Full commit id of HarrytheCake/CakeConfighub to validate against (its core + bundled maps).
+  CAKECONFIGHUB_REF: "2bcda12ca0bd1301b0c87cf846dca3f85da5666b"  # 0.3.1
 
 jobs:
   validate:
@@ -34,10 +34,8 @@ jobs:
           java-version: "21"
 
       # The validator runs CakeConfighub's own parsers and bundled maps: it builds them from a pinned commit of the public
-      # CakeConfighub repo. Set CAKECONFIGHUB_REF (env at the top) to a full commit id of HarrytheCake/CakeConfighub that
-      # has the shared-settings code (0.2.0+). While it is empty the check only warns: run tools/validator/run.py by hand.
+      # CakeConfighub repo. Take a newer one (CAKECONFIGHUB_REF at the top) when its parsers or bundled maps change.
       - name: CakeConfighub source (pinned)
-        if: env.CAKECONFIGHUB_REF != ''
         uses: actions/checkout@v4
         with:
           repository: HarrytheCake/CakeConfighub
@@ -46,10 +44,4 @@ jobs:
           persist-credentials: false
 
       - name: Validate maps and samples
-        if: env.CAKECONFIGHUB_REF != ''
         run: python tools/validator/run.py --repo . --core .cakeconfighub
-
-      - name: Validator not pinned yet
-        if: env.CAKECONFIGHUB_REF == ''
-        run: |
-          echo "::warning::CAKECONFIGHUB_REF is empty (CakeConfighub 0.2.0 not on the public repo yet): run tools/validator/run.py by hand before merging."
