@@ -1,0 +1,6 @@
+disableParticles = false
+maxParticlesPerSheet = 16384
+particleRenderDistanceMultiplier = 1.0
+asynchronousTicking = true
+reduceAllChance = 0.0
+reduceDecreasedChance = 0.0

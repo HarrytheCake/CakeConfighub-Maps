@@ -2,11 +2,12 @@
 // build's TOML file ([Client] there); ids meet through shareId. The file's common section holds gameplay values
 // (teleporting, search limits, XP cost, durability) and is never mapped.
 // Share map (hub: false): only CakeConfighub's shared settings use it, the hub page doesn't list it.
+// Its version starts with Minecraft's (1.20.1-2.6.0-fabric), so the folder sets the range.
 // Samples: samples/1.20.1-fabric-explorerscompass-2.6.0
 {
   format: 1,
   mod: "explorerscompass",
-  versions: ">=2 <3",
+  versions: "*",
   file: "config/explorerscompass.json",
   type: "json",
   hub: false,

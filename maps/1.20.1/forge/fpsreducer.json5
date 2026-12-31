@@ -2,11 +2,12 @@
 // Share map (hub: false): only CakeConfighub's shared settings use it, the hub page doesn't list it.
 // When and how far the frame rate drops and the HUD's look are preferences. The HUD corner offsets and alignments, the
 // colours (hex text without "#"), the profile slot, CPU-usage readout, player-config switch and debug aren't mapped.
+// Its version starts with Minecraft's (1.20.1-2.5.1), so the folder sets the range.
 // Samples: samples/1.20.1-forge-fpsreducer-2.5, samples/1.20.1-forge-fpsreducer-2.5.1
 {
   format: 1,
   mod: "fpsreducer",
-  versions: ">=2.5 <2.6",
+  versions: "*",
   file: "config/fpsreducer/fpsreducer-client.toml",
   type: "toml",
   hub: false,

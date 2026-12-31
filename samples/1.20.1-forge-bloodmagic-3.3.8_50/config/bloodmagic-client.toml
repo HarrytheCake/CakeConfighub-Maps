@@ -1,0 +1,3 @@
+[client]
+	alwaysRenderRoutingLines = false
+	sigilHoldingSkipsEmptySlots = false

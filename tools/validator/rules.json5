@@ -26,6 +26,14 @@
 
   // Plain switches or numbers whose key happens to contain one of the words above (id, why).
   allowedKeys: [
+    { id: "chloride:world.shading.onlyPaths", why: "a bool: limit the shading change to path blocks; holds no path" },
+    { id: "chloride:world.shading.vanillaPaths", why: "a bool: light path blocks the vanilla way; holds no path" },
+    { id: "sspb:only_affect_path_blocks", why: "a bool: limit the shading change to path blocks; holds no path" },
+    { id: "sspb:vanilla_path_block_lighting", why: "a bool: light path blocks the vanilla way; holds no path" },
+    { id: "sodium-extra:render_settings.player_name_tag", why: "a bool: render player name tags; holds no name" },
+    { id: "industrialforegoing:ClientConfig.DONATION_LINK_ENABLED", why: "Boolean controlling donation button visibility. Contains no link." },
+    { id: "bettergrass:general.resourcePackCompatibilityMode", why: "Boolean compatibility switch with no pack name." },
+    { id: "bettergrass:general.blocks.dirtPaths", why: "Boolean controlling dirt path block rendering." },
     { id: "citresewn:broken_paths", why: "a bool: whether CIT Resewn accepts resource packs with broken paths; holds no path" },
     { id: "xaerominimap:waypoint_teleport_cross_dimension", why: "a bool: allow cross-dimension teleport from the waypoint menu" },
     { id: "xaerominimap:waypoint_partial_y_teleport", why: "a bool (old key partialYTeleportation); holds no command" },
@@ -86,6 +94,15 @@
 
   // Setting ids that must be device-only (they follow the PC's hardware), as globs.
   deviceOnly: [
+    "securitycraft:frame_feed_*", "securitycraft:more_performant_sri_rendering", "enderio:general.machineVolume",
+    "structure_gel:building_tool.thread_building_tool", "structure_gel:building_tool.max_clone_compile_time",
+    "blueprint:maxScreenShakers",
+    "sound_physics_remastered:reverb_gain", "visuality:waterCircles.density", "visuality:waterCircles.radius",
+    "fallingleaves:startingSpawnRadius", "cwb:preferredFullscreenMode", "cwb:useDelayedFullscreen",
+    "cwb:useScaledFramebuffer", "cwb:autoHideDock", "cwb:autoHideMenuBar",
+    "entityculling:forceDisplayCulling", "fabric-api:ambient-occlusion-mode",
+    "entity_model_features:sodiumFastVertexWriting", "entity_model_features:animationFrameSkipDuringIrisShadowPass",
+    "yet_another_config_lib_v3:preloadComplexImageFormats",
     "sodium:*", "iris:maxShadowRenderDistance",
     "immediatelyfast:font_atlas_resizing", "immediatelyfast:map_atlas_generation", "immediatelyfast:hud_batching",
     "immediatelyfast:fast_*", "immediatelyfast:experimental_*", "immediatelyfast:enhanced_batching", "immediatelyfast:skip_*",
@@ -128,6 +145,9 @@
 
   // Setting ids only one mod version has (so they meet no other sample). Checked by hand when this list changes.
   singleIds: [
+    { id: "fluxnetworks:gui.enableModernDesign", why: "Only 8.0.0 writes the GUI style switch." },
+    { id: "betteradvancements:keepAdvancementsTitle", why: "Only 26.1.2 NeoForge writes the title visibility switch." },
+    { id: "lambdynlights:light_sources.block_entities", why: "Only bundled 1.20.4 for 2.3 has this switch in a clean install." },
     { id: "betterpingdisplay:pingTextFormatString", why: "read only by CakeConfighub's bundled 1.20.4 map; no community map reads it" },
     { id: "modmenu:update_channel", why: "Mod Menu 11+ (1.21.1); the 1.21.11 sample that also had it was a shipped copy, removed 2026-12-10" },
     { id: "continuity:use_manual_culling", why: "early Continuity 3.0 builds only (1.20.1)" },

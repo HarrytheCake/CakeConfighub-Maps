@@ -1,0 +1,12 @@
+[General]
+invertShift = false
+invertClick = false
+[Integration]
+enableWaila = true
+enableTheOneProbe = true
+[Render]
+labelRenderDistance = 20.0
+quantityRenderDistance = 10.0
+quantityFadeDistance = 20.0
+[Render.FramedDrawers]
+renderTranslucentMaterials = true

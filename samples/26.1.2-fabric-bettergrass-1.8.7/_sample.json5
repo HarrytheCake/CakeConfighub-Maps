@@ -1,0 +1,7 @@
+{
+  mc: "26.1.2",
+  loader: "fabric",
+  mod: "bettergrass",
+  version: "1.8.7+fabric.26.1.2",
+  source: "Written by the mod itself in a throwaway 26.1.2 fabric instance; comments and lists stripped.",
+}

@@ -1,0 +1,6 @@
+[bns]
+	bnsMinecraftStyle = 0
+	bnsDockPadding = 0
+	bnsDockBorder = 8
+	bnsDoubleClickSpeed = 10
+	bnsTooltipCooldown = 10

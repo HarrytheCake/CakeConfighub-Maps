@@ -1,0 +1,48 @@
+{
+  "hotbarScrollSoundEffect": {
+    "shouldPlay": true,
+    "enabledDynamic": true
+  },
+  "hotbarPickSoundEffect": {
+    "shouldPlay": true,
+    "enabledDynamic": true
+  },
+  "inventoryOpenSoundEffect": {
+    "shouldPlay": true,
+    "enabledDynamic": true
+  },
+  "inventoryCloseSoundEffect": {
+    "shouldPlay": true,
+    "enabledDynamic": false
+  },
+  "inventoryScrollSoundEffect": {
+    "shouldPlay": true
+  },
+  "typingSoundEffect": {
+    "shouldPlay": true
+  },
+  "ignoreEmptyInventorySlots": false,
+  "itemDropSoundEffect": {
+    "shouldPlay": true,
+    "enabledDynamic": true
+  },
+  "itemCopySoundEffect": {
+    "shouldPlay": true,
+    "enabledDynamic": true
+  },
+  "itemDeleteSoundEffect": {
+    "shouldPlay": true,
+    "enabledDynamic": true
+  },
+  "itemDragSoundEffect": {
+    "shouldPlay": true,
+    "enabledDynamic": true
+  },
+  "itemClickSoundEffect": {
+    "shouldPlay": true,
+    "enabledDynamic": true
+  },
+  "ignoreEmptyHotbarSlots": false,
+  "enableItemSoundCooldown": true,
+  "enableDynamicItemSounds": true
+}

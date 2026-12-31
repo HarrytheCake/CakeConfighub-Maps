@@ -1,0 +1,8 @@
+screenShakeScale = 1.0
+maxScreenShakers = 256
+disableExperimentalSettingsScreen = true
+[slabfishSettings]
+	enabled = true
+	backpackEnabled = true
+	sweaterEnabled = true
+	typeEnabled = true

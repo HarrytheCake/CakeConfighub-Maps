@@ -3,11 +3,12 @@
 // Share map (hub: false): only CakeConfighub's shared settings use it, the hub page doesn't list it.
 // What this player sends to others (mouse, typing, open screen, idle) and what it shows of others: privacy and look
 // preferences. The GUI update rate is device-only. Not mapped: the typing texts (free text), dummySetting.
+// Its version starts with Minecraft's (1.21.0-1.2.7), so the folder sets the range.
 // Samples: samples/1.21.1-neoforge-watut-1.2.7
 {
   format: 1,
   mod: "watut",
-  versions: ">=1.2 <1.3",
+  versions: "*",
   file: "config/watut-client.toml",
   type: "toml",
   hub: false,

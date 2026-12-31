@@ -1,0 +1,7 @@
+{
+  mc: "1.20.4",
+  loader: "neoforge",
+  mod: "patchouli",
+  version: "1.20.4-85-NEOFORGE",
+  source: "Written by the mod itself in a throwaway 1.20.4 neoforge instance; comments and lists stripped.",
+}

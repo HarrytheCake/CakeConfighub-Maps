@@ -1,0 +1,5 @@
+[simple_mode]
+hide_modlist_section = false
+
+[gui_customisation]
+screenshot_of_gui_notice_animated_border = true

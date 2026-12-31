@@ -1,0 +1,21 @@
+{
+  "sound": {
+    "rainVolume": 0.2,
+    "snowVolume": 0.1,
+    "windVolume": 0.1
+  },
+  "wind": {
+    "yLevelAdjustment": true
+  },
+  "compat": {
+    "renderDefaultRain": false,
+    "renderDefaultSnow": false,
+    "doDefaultSplashing": false,
+    "waterTint": true,
+    "tintMix": 0.6,
+    "dontTintWithShaders": true,
+    "crossBiomeBorder": false,
+    "useHeightmapTemp": true,
+    "rippleUsePackRes": true
+  }
+}

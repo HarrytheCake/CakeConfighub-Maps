@@ -1,0 +1,15 @@
+{
+  "ignoreSilencedStatusEffects": true,
+  "positiveStatusEffectGainSoundEffect": {
+    "shouldPlay": true
+  },
+  "negativeStatusEffectGainSoundEffect": {
+    "shouldPlay": true
+  },
+  "positiveStatusEffectLoseSoundEffect": {
+    "shouldPlay": true
+  },
+  "negativeStatusEffectLoseSoundEffect": {
+    "shouldPlay": true
+  }
+}

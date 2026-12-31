@@ -21,7 +21,7 @@
     { key: "defaultUncompletedLineColor", type: "colour", colourAs: "string" },
     { key: "doAdvancementsBackgroundFade", type: "bool" },
     { key: "orderTabsAlphabetically", type: "bool" },
-    { key: "uiScaling", type: "int" },
+    { key: "uiScaling", type: "int", min: 1, max: 100 },
     { key: "criteriaDetailRequiresShift", type: "bool" },
     { key: "addInventoryButton", type: "bool" },
     { key: "defaultDrawDirectLines", type: "bool" },

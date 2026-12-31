@@ -1,0 +1,17 @@
+[lights]
+	lightsEnabled = false
+	touchLightLuminance = 8
+	touchLightDuration = 8
+[overlays]
+	xTooltip = 20
+	yTooltip = 0
+	xManaBar = 0
+	yManaBar = 0
+	showRecipeBook = true
+	toggleSelectionHUD = true
+[misc]
+	no_end_portal_render = false
+	disable_skyweave = false
+	glyphTooltips = true
+	gui_transparency = true
+	opaque_particles = false

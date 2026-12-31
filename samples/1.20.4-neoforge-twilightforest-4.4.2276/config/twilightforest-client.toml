@@ -1,0 +1,10 @@
+silentCicadas = false
+silentCicadasOnHead = false
+firstPersonEffects = true
+rotateTrophyHeadsGui = true
+disableLockedBiomeToasts = false
+questRamWoolIndicator = true
+fortificationShieldIndicator = true
+cloudBlockPrecipitationDistance = -1
+prettifyOreMeterGui = true
+totemCharmAnimation = false

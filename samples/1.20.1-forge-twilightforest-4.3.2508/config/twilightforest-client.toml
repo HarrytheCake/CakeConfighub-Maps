@@ -1,0 +1,7 @@
+silentCicadas = false
+silentCicadasOnHead = false
+firstPersonEffects = true
+rotateTrophyHeadsGui = true
+disableLockedBiomeToasts = false
+questRamWoolIndicator = true
+cloudBlockPrecipitationDistance = -1

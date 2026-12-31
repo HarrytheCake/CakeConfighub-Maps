@@ -1,0 +1,4 @@
+[general]
+machineVolume = 1.0
+[ioconfig]
+neighbourTransparency = 0.4

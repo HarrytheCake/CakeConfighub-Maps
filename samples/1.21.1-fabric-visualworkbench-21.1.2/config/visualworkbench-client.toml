@@ -1,0 +1,3 @@
+rotate_ingredients = "CLOSEST_PLAYER"
+flat_rendering = false
+render_result = true

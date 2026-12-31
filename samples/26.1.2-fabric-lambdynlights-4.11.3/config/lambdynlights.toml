@@ -1,0 +1,15 @@
+mode = "fancy"
+chunk_rebuild_scheduler = "culling"
+[adaptive_ticking]
+	background_sleep = true
+[light_sources]
+	entities = true
+	self = true
+	water_sensitive_check = true
+	creeper = "simple"
+	tnt = "off"
+	beam = true
+	firefly = true
+	guardian_laser = true
+	sonic_boom = true
+	glowing_effect = true

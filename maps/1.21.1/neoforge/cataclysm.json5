@@ -19,6 +19,6 @@
     { key: ["client", "setFirstPerson(on/off)"], type: "bool" },
     { key: ["client", "custombossbar(on/off)"], type: "bool" },
     { key: ["client", "BossMusic(on/off)"], type: "bool" },
-    { key: "client.BossMusicVolume", type: "int" },
+    { key: "client.BossMusicVolume", type: "int", min: 1, max: 100 },
   ],
 }

@@ -1,0 +1,154 @@
+[fullscreen]
+mode = "WINDOWED"
+disableBorderlessOptimizations = false
+attachModeF11 = "ATTACH"
+adaptiveSync = false
+[overlay]
+contrast = "SHADOW"
+scale = 100
+[overlay.fps]
+mode = "ADVANCED"
+systemDetails = "OFF"
+engine = false
+totalMemory = false
+align = "LEFT"
+verticalAlign = "TOP"
+margin = 12
+verticalMargin = 12
+transparency = 0
+[overlay.coords]
+mode = "SIMPLE"
+colors = true
+rotationNewLine = false
+rotationTransparency = 75
+align = "CENTER"
+verticalAlign = "BOTTOM"
+margin = 0
+verticalMargin = 170
+transparency = 75
+[overlay.biome]
+enabled = false
+colorByBiome = true
+align = "RIGHT"
+verticalAlign = "TOP"
+margin = 12
+verticalMargin = 12
+transparency = 75
+lightOnChange = true
+[overlay.running]
+enabled = false
+align = "RIGHT"
+verticalAlign = "BOTTOM"
+margin = 12
+verticalMargin = 12
+transparency = 75
+lightOnChange = true
+[interface]
+hideJREMI = false
+hideJREMIHint = false
+fontShadows = true
+fastLanguageReload = true
+settingsScreen = "CHLORIDE"
+advancedTooltips = false
+profilerPie = false
+[interface.toasts]
+enabled = true
+advancements = true
+recipes = true
+system = true
+tutorial = true
+[interface.debug]
+steady = false
+interval = 10
+[world]
+cloudsHeight = 192
+leavesCulling = "OFF"
+lowerVoidHorizon = 63
+farSkybox = true
+pistonPush = true
+trueBrightness = "OFF"
+lightUpdates = true
+lightUpdatesWarning = true
+[world.fog]
+enabled = true
+onOverworld = true
+onNether = true
+onEnd = true
+blueBand = true
+custom = false
+start = 0
+end = 192
+shape = "CYLINDER"
+[world.animations]
+enabled = true
+water = true
+lava = true
+fire = true
+portal = true
+sculk = true
+other = true
+[world.sky]
+dome = true
+sun = true
+moon = true
+stars = true
+biomeColors = true
+[world.weather]
+enabled = true
+sound = true
+darkening = true
+flash = true
+[world.shading]
+shadowyness = 0
+onlyPaths = false
+vanillaPaths = false
+[player]
+fastSneak = false
+clearSpectator = false
+[darkness]
+mode = "VANILLA"
+onOverworld = true
+onNether = false
+netherFogBright = 0.5
+onEnd = false
+endFogBright = 0.5
+byDefault = false
+onNoSkyLight = false
+blockLightOnly = false
+affectedByMoonPhase = true
+newMoonBright = 0.0
+fullMoonBright = 0.25
+[particles]
+rain = true
+rainDrops = true
+blockCracking = true
+blockDestroyed = true
+[entities.nametags]
+entities = true
+players = true
+items = true
+[entities.details]
+armorStands = true
+paintings = true
+itemFrames = true
+enchantingBook = true
+beaconBeam = true
+beaconBeamLimit = false
+[entities.culling]
+tileEntities = true
+tileEntityDistanceX = 4096
+tileEntityDistanceY = 32
+entities = true
+entityLimit = 512
+entityDistanceX = 4096
+entityDistanceY = 32
+monsters = false
+monsterDistanceX = 16384
+monsterDistanceY = 64
+[fastBlocks]
+chests = false
+beds = false
+[zoom]
+enabled = true
+smooth = true
+max = 50.0

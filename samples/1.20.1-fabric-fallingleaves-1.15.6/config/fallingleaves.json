@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "leafSize": 5,
+  "leafLifespan": 200,
+  "dropFromPlayerPlacedBlocks": true,
+  "leavesOnBlockHit": true,
+  "minimumFreeSpaceBelow": 1,
+  "windEnabled": true,
+  "startingSpawnRadius": 0,
+  "maxDecayLeaves": 9
+}

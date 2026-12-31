@@ -1,0 +1,31 @@
+{
+  "client": {
+    "disableColoredCableRecipesInJEI": true,
+    "enableFacadesInRecipeViewer": false,
+    "enableFacadeRecipesInRecipeViewer": true,
+    "enableEffects": true,
+    "useTerminalUseLargeFont": false,
+    "useColoredCraftingStatus": true,
+    "showPlacementPreview": true,
+    "notifyForFinishedCraftingJobs": true,
+    "clearGridOnClose": false,
+    "terminalMargin": 25
+  },
+  "terminals": {
+    "pinAutoCraftedItems": true
+  },
+  "search": {
+    "searchModNameInTooltips": false,
+    "useExternalSearch": false,
+    "clearExternalSearchOnOpen": true,
+    "syncWithExternalSearch": true,
+    "rememberLastSearch": true,
+    "autoFocusSearch": false
+  },
+  "tooltips": {
+    "showCellUpgrades": true,
+    "showCellContent": true,
+    "maxCellContentShown": 5,
+    "enableGuideHotkey": true
+  }
+}

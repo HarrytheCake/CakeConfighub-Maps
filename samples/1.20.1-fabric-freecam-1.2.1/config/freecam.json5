@@ -1,0 +1,18 @@
+{
+  "movement": {
+    "flightMode": "DEFAULT",
+    "horizontalSpeed": 1.0,
+    "verticalSpeed": 1.0
+  },
+  "visual": {
+    "perspective": "INSIDE",
+    "showPlayer": true,
+    "showHand": false,
+    "fullBright": false,
+    "showSubmersion": false
+  },
+  "notification": {
+    "notifyFreecam": true,
+    "notifyTripod": true
+  }
+}

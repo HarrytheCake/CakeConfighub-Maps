@@ -1,0 +1,42 @@
+[settings]
+invert-pick-block-behaviour = false
+[settings.bit-bag]
+invert-durability-bar-indication = false
+[settings.placement]
+[settings.placement.render-mode]
+success = "GHOST_BLOCK_MODEL"
+failed = "GHOST_BLOCK_MODEL_SOLID_COLOR"
+[settings.placement.color]
+[settings.chiseling-previews]
+[settings.chiseling-previews.default]
+[settings.chiseling-previews.default.colors]
+[settings.chiseling-previews.debug]
+enabled = false
+[settings.chiseling-previews.debug.mutator]
+[settings.chiseling-previews.debug.mutator.colors]
+[settings.selected-tool-mode-icons]
+[settings.clipboard]
+size = 64
+add-broken-blocks = true
+add-picked-blocks = true
+[settings.patterns]
+[settings.warnings]
+show-cool-down-error = false
+[settings.interactions]
+scrolling-changes-mode = true
+[performance]
+[performance.caches]
+[performance.caches.sizes]
+bit-storage-content-models = 100
+block-models = 3500
+block-faces = 1000000
+cull-testing = 3500
+stack-models = 100
+[performance.lighting]
+extract-lighting-values-from-faces = true
+extract-lighting-values-from-blockstates = false
+[performance.model-building]
+thread-count = 14
+[gui]
+[gui.radial-menu]
+display-mouse-indicator = false

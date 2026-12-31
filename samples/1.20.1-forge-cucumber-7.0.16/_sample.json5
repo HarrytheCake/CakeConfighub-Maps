@@ -1,0 +1,7 @@
+{
+  mc: "1.20.1",
+  loader: "forge",
+  mod: "cucumber",
+  version: "7.0.16",
+  source: "Written by the mod itself in a throwaway 1.20.1 forge instance; comments and lists stripped.",
+}

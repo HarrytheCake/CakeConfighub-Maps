@@ -1,0 +1,7 @@
+{
+  mc: "1.20.1",
+  loader: "forge",
+  mod: "refinedstorage",
+  version: "1.12.4",
+  source: "Written by the mod itself in a throwaway 1.20.1 forge instance; comments and lists stripped.",
+}

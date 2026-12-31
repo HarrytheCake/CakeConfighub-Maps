@@ -1,0 +1,16 @@
+{
+  "client": {
+    "overlay": {
+      "enableOverlay": true,
+      "offsetX": 20,
+      "offsetY": 30
+    },
+    "enableLegacyGui": false,
+    "enableToolCycling": true,
+    "disableScrollWheel": false,
+    "obtainTips": true,
+    "renderTools": true,
+    "renderBackpackWithElytra": true,
+    "disableBackpackRender": false
+  }
+}

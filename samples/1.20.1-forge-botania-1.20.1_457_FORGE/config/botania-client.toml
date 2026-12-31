@@ -1,0 +1,19 @@
+seasonalFeatures = true
+references = true
+splashes = true
+[rendering]
+	shaders = true
+	boundBlockWireframe = true
+	accessories = true
+	manaBarHeight = 29
+	staticFloaters = false
+	[rendering.fancySkybox]
+		enabled = true
+		normalWorlds = false
+	[rendering.lexicon]
+		rotatingItems = true
+		render_3d = true
+[particles]
+	powerSystem = false
+	staticWandBeam = false
+	elvenPortal = true

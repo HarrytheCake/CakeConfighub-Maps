@@ -1,0 +1,16 @@
+[global]
+	hideOverlays = "ALL"
+	blockOverlay = false
+	miniRender = true
+	enableScissor = false
+
+[splash]
+	type = "PROGRESS"
+	rgbProgress = false
+	animationSpeed = 1000.0
+
+[other]
+	resetResources = true
+	reInitScreen = true
+	earlyPackStatusSend = false
+	doubleLoad = "FORCE_LOAD"

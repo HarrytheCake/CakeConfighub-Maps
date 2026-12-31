@@ -1,0 +1,19 @@
+{
+  "core": {
+    "notifications": true
+  },
+  "advanced": {
+    "skipPostRenderGui": false,
+    "skipPostScreenshotGui": false,
+    "fullBrightness": "replaymod.gui.settings.fullbrightness.gamma"
+  },
+  "recording": {
+    "indicator": true,
+    "renameDialog": true
+  },
+  "replay": {
+    "showChat": true,
+    "legacyMainMenuButton": false,
+    "mainMenuButton": "DEFAULT"
+  }
+}

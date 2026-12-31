@@ -1,0 +1,12 @@
+{
+  "sidebar": {
+    "enabled": true,
+    "position": "top_left"
+  },
+  "tooltips": {
+    "entity_modname": true,
+    "fluid_modname": true,
+    "image_modname": true,
+    "item_modname": false
+  }
+}

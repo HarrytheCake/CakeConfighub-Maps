@@ -1,0 +1,7 @@
+{
+  mc: "1.20.4",
+  loader: "neoforge",
+  mod: "naturescompass",
+  version: "1.20.4-3.0.0-neoforge",
+  source: "Written by the mod itself in a throwaway 1.20.4 neoforge instance; comments and lists stripped.",
+}

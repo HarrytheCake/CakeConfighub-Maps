@@ -1,0 +1,11 @@
+[Freecam]
+	"Flight Mode" = "DEFAULT"
+	"Horizontal Speed" = 1.0
+	"Vertical Speed" = 1.0
+	"Initial Perspective" = "INSIDE"
+	"Show Player" = true
+	"Show Hand" = false
+	"Full Brightness" = false
+	"Show Submersion Fog" = false
+	"Freecam Notifications" = true
+	"Tripod Notifications" = true

@@ -1,0 +1,7 @@
+{
+  mc: "1.20.4",
+  loader: "fabric",
+  mod: "ichunutil",
+  version: "1.0.3",
+  source: "Written by the mod itself in a throwaway 1.20.4 fabric instance; comments and lists stripped.",
+}

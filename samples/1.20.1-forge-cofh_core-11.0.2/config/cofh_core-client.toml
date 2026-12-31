@@ -1,0 +1,8 @@
+[Tooltips]
+	"Show Enchantment Descriptions" = true
+	"Show Item Descriptions" = true
+	"Show Item Tags" = true
+	"Always Show Item Details" = false
+	"Show 'Hold Shift for Details' Message" = true
+	"Dynamically Light Particles" = true
+	"Stylized Graphics" = true

@@ -1,0 +1,7 @@
+{
+  mc: "1.20.1",
+  loader: "forge",
+  mod: "fastbench",
+  version: "8.0.4",
+  source: "Written by the mod itself in a throwaway 1.20.1 forge instance; comments and lists stripped.",
+}

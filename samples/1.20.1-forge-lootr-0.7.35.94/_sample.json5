@@ -1,0 +1,7 @@
+{
+  mc: "1.20.1",
+  loader: "forge",
+  mod: "lootr",
+  version: "0.7.35.94",
+  source: "Written by the mod itself in a throwaway 1.20.1 forge instance; comments and lists stripped.",
+}

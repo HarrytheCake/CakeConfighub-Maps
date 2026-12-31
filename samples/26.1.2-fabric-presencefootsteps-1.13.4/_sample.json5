@@ -1,0 +1,7 @@
+{
+  mc: "26.1.2",
+  loader: "fabric",
+  mod: "presencefootsteps",
+  version: "1.13.4+26.1",
+  source: "Written by the mod itself in a throwaway 26.1.2 fabric instance; comments and lists stripped.",
+}

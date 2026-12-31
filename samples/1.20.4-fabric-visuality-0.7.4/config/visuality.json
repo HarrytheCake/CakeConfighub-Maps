@@ -1,0 +1,15 @@
+{
+  "slimeEnabled": true,
+  "chargeEnabled": true,
+  "sparkleEnabled": true,
+  "soulEnabled": true,
+  "waterCircles": {
+    "enabled": true,
+    "colored": true,
+    "density": 10,
+    "radius": 16
+  },
+  "hitParticlesEnabled": true,
+  "shinyArmorEnabled": true,
+  "shinyBlocksEnabled": true
+}

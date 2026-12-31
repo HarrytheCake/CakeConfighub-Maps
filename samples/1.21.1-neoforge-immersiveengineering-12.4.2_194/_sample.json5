@@ -1,0 +1,7 @@
+{
+  mc: "1.21.1",
+  loader: "neoforge",
+  mod: "immersiveengineering",
+  version: "12.4.2-194",
+  source: "Written by the mod itself in a throwaway 1.21.1 neoforge instance; comments and lists stripped.",
+}

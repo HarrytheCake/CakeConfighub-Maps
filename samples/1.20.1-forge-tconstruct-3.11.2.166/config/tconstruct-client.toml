@@ -1,0 +1,29 @@
+[client]
+	tankFluidModel = false
+	maxSmelteryItemQuads = 3500
+	modifiersIDsInAdvancedTooltips = true
+
+	[client.jei]
+		showModifiers = true
+		showAllTableVariants = false
+		showAllAnvilVariants = true
+		showAllSmelteryVariants = false
+		showFilledFluidTanks = false
+		showPotionFluid = true
+
+	[client.modifiers]
+		renderShieldSlotItem = true
+		renderSleevesItem = true
+
+		[client.modifiers.itemFrame]
+			render = true
+			xOffset = 0
+			yOffset = 0
+			location = "TOP_LEFT"
+			itemsPerRow = 5
+
+		[client.modifiers.minimap]
+			xOffset = 0
+			yOffset = 0
+			scale = 0.75
+			location = "TOP_LEFT"
